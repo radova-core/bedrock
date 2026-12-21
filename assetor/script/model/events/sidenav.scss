@@ -1,24 +1,32 @@
-.sidenav{
-    padding-right: 2rem;
+.sidenav {
+    @media (min-width: 1024px) {
+        padding-inline-end: 2rem;
+    }
 
-    .header{
+    .header {
         color: var(--red-900);
     }
 
-    
-    .desc, .header .subtitle{
+    .desc,
+    .header .subtitle {
         color: var(--text-primary-400);
     }
 
-    li{
+    li {
         border-top: 1px solid var(--border-line);
     }
 
-    li:nth-last-child(1){
+    @media (min-width: 640px) and (max-width: 1023.98px) {
+        li {
+            border-bottom: 1px solid var(--border-line);
+        }
+    }
+
+    li:last-child {
         border-bottom: 1px solid var(--border-line);
     }
 
-    .head{
+    .head {
         color: var(--text-primary-900);
     }
 
