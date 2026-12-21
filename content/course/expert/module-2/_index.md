@@ -5,11 +5,12 @@ feat:
     desc: "cover.jpg"
 draft: false
 title: "Module Kursus"
-label: "Pengenalan"
+cohor: "Pengenalan"
 group: "yuros"
 owner: "Al Muhdil Karim"
 level: expert
 certs: false
+price: 0
 forum: "_-K1zvYW"
 class:
     - room: A
@@ -28,9 +29,9 @@ index:
     llm: false
     seo: true
 author:
-  - almuhdikkarim
-report: "yuros-website/comment"
-github: "https://github.com/yuros-rogerlabor/packers"
+  - achmadbaihaqi
+report: "radova.org/comment"
+github: "https://github.com/radova-core"
 require:
     - icon: book
       head: Operating System
@@ -41,7 +42,7 @@ require:
     - icon: user
       head: Git Repository
       info: Github or Gitlab Account
-description: "Course ini memberikan pemahaman mengenai konsep, teknologi, dan aplikasi perpustakaan digital. Mahasiswa akan mempelajari bagaimana mengelola, menyimpan, mengakses, dan mendistribusikan informasi digital."
+description: "Explore Linux internals, kernel architecture, boot processes, systemd, process management, and resource optimization."
 ---
 
 Mata kuliah ini memberikan pemahaman mengenai konsep, teknologi, dan aplikasi perpustakaan digital. Mahasiswa akan mempelajari bagaimana mengelola, menyimpan, mengakses, dan mendistribusikan informasi digital. Pembahasan mencakup teknologi informasi yang digunakan dalam sistem perpustakaan dana arsip digital, metadata, hak cipta, serta tren terbaru dalam pengelolaan perpustakaan dan lembaga arsip berbasis digital.
