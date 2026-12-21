@@ -4,7 +4,7 @@
   {{- $count := len $items -}}
   {{- $lastIdx := sub $count 1 -}}
 
-    <section class="raileds py-12" aria-labelledby="rail-heading">
+    <section class="raileds py-8 md:py-12" aria-labelledby="rail-heading">
         <div class="wrap">
 
             {{- if gt $count 0 -}}{{- range $i, $item := $items -}}{{- $hasTrack := lt $i $lastIdx -}}
@@ -16,11 +16,11 @@
                     <p>Chapter</p>
                 </div>
 
-                <div class="track-col hide-mobile" aria-hidden="true">
+                <div class="track-col" aria-hidden="true">
                     <span class="ring">
                         {{- $icon := "ph-desktop" -}}
                         {{- if .icon -}}{{- $icon = .icon -}}{{- end -}}
-                        <i class="ph {{ $icon }} text-3xl" aria-hidden="true"></i>
+                        <i class="ph {{ $icon }} text-2xl md:text-3xl" aria-hidden="true"></i>
                     </span>
                     {{- if $hasTrack -}}
                     <span class="line">

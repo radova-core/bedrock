@@ -1,13 +1,15 @@
-<section class="diciple  py-12">
-    <ul class="wrap py-12 grid grid-cols-2">
-        {{- range .Params.feat_1 -}}
-        <li class="boxs left top p-12">
-            <h3 class="text-xl mb-6">
-                {{- with .iter -}}<div class="iter fw-400 text-md">{{ . }} / </div>{{- end -}}
-                {{- with .lead -}}<div class="lead text-xl">{{ . }}</div>{{- end -}}
-            </h3>
-            {{- with .desc -}}<p class="desc text-lg">{{ . }}</p>{{- end -}}
-        </li>
-        {{- end -}}
-    </ul>
+<section class="diciple py-8 md:py-12">
+    <div class="wrap py-6 md:py-12">
+        <ul class="grid grid-cols-1 md:grid-cols-2">
+            {{- range .Params.feat_1 -}}
+            <li class="boxs left top p-6 sm:p-8 lg:p-12">
+                <h3 class="text-xl mb-6">
+                    {{- with .iter -}}<div class="iter fw-400 text-md">{{ . }} / </div>{{- end -}}
+                    {{- with .lead -}}<div class="lead text-xl">{{ . }}</div>{{- end -}}
+                </h3>
+                {{- with .desc -}}<p class="desc text-md md:text-lg">{{ . }}</p>{{- end -}}
+            </li>
+            {{- end -}}
+        </ul>
+    </div>
 </section>

@@ -1,7 +1,11 @@
 
 .rices {
-    margin-block-end: 6rem;
+    margin-block-end: 3rem;
     padding-inline: var(--section-gaps, 16px);
+
+    @media (min-width: 768px) {
+        margin-block-end: 6rem;
+    }
     
     .stage {
         position: relative;

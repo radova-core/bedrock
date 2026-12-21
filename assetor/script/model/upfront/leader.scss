@@ -13,16 +13,16 @@
         font-family: var(--font-mono);
     }
 
-    .base{
-        padding-left: .65rem;
+    .base {
+        padding-inline-start: .65rem;
         color: var(--red-900);
     }
 
-    .iter{
-        margin-left: auto;
+    .iter {
+        margin-inline-start: auto;
     }
 
-    .prive{
-        margin-left: auto;
+    .prive {
+        margin-inline-start: auto;
     }
 }
