@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Postman Flathub package banner"
   capt: "Postman Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Postman package metadata and installation guide"
   capt: "Install Postman via Flatpak"
 draft: false

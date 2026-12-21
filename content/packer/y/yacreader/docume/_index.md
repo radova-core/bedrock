@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "YACReader documentation banner"
   capt: "Documentation for YACReader"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "YACReader Flatpak documentation"
   capt: "Getting started with YACReader"
 draft: false
@@ -15,32 +15,6 @@ owner: "YACReader"
 description: "Getting started guide and configuration documentation for YACReader (com.yacreader.YACReader) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **YACReader** (`com.yacreader.YACReader`).
-
-### First Launch
-
-After installing via Flathub, launch **YACReader** from your desktop application menu or via terminal:
-
-```bash
-flatpak run com.yacreader.YACReader
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/com.yacreader.YACReader/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions com.yacreader.YACReader
-```
-
-For official documentation, visit [www.yacreader.com/](https://www.yacreader.com/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

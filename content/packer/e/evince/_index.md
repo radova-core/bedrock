@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Evince Flathub package banner"
   capt: "Evince Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Evince package metadata and installation guide"
   capt: "Install Evince via Flatpak"
 draft: false

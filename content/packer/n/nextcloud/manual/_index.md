@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Nextcloud Desktop manual banner"
   capt: "Manual page for Nextcloud Desktop"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Nextcloud Desktop CLI and usage manual"
   capt: "Command reference for Nextcloud Desktop"
 draft: false
@@ -15,32 +15,6 @@ owner: "Nextcloud"
 description: "Command-line reference and usage manual for Nextcloud Desktop (com.nextcloud.desktopclient.nextcloud) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**nextcloud** — Desktop synchronization client for connecting your files to a Nextcloud server.
-
-## SYNOPSIS
-
-```bash
-flatpak run com.nextcloud.desktopclient.nextcloud [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub com.nextcloud.desktopclient.nextcloud` | Install Nextcloud Desktop from Flathub |
-| `flatpak run com.nextcloud.desktopclient.nextcloud` | Launch Nextcloud Desktop |
-| `flatpak update com.nextcloud.desktopclient.nextcloud` | Update Nextcloud Desktop to the latest version |
-| `flatpak info com.nextcloud.desktopclient.nextcloud` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall com.nextcloud.desktopclient.nextcloud` | Remove Nextcloud Desktop from the system |
-
-## FILES
-
-- `~/.var/app/com.nextcloud.desktopclient.nextcloud/config/` — User configuration files
-- `~/.var/app/com.nextcloud.desktopclient.nextcloud/data/` — Persistent application data
-- `~/.var/app/com.nextcloud.desktopclient.nextcloud/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/nextcloud/desktop/issues](https://github.com/nextcloud/desktop/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Xournal++ Flathub package banner"
   capt: "Xournal++ Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Xournal++ package metadata and installation guide"
   capt: "Install Xournal++ via Flatpak"
 draft: false

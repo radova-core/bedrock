@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Grafana Docker image banner"
   capt: "Grafana container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Grafana Docker image documentation"
   capt: "Run Grafana with Docker"
 draft: false
@@ -33,64 +33,6 @@ source: "https://github.com/grafana/grafana"
 docs: "https://grafana.com/docs/grafana/latest/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Grafana is an open-source analytics and interactive visualization platform for metrics, logs, and traces.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull grafana/grafana:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name grafana -p 3000:3000 -v grafana_data:/var/lib/grafana grafana/grafana:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  grafana:
-    image: grafana/grafana:latest
-    container_name: grafana
-    restart: unless-stopped
-    ports:
-      - "3000:3000"
-    environment:
-      - GF_SECURITY_ADMIN_USER=admin
-      - GF_SECURITY_ADMIN_PASSWORD=admin
-    volumes:
-      - grafana_data:/var/lib/grafana
-
-volumes:
-  grafana_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `GF_SECURITY_ADMIN_USER` | Initial admin username | `admin` |
-| `GF_SECURITY_ADMIN_PASSWORD` | Initial admin password | `admin` |
-
-## Volumes & Ports
-
-- **Ports:** 3000 (Web UI)
-- **Volumes:** /var/lib/grafana — Dashboards, plugins, and SQLite DB
-
-## Supported Tags
-
-- `latest`
-- `11.4.0`
-- `11.4.0-ubuntu`
-
-## License & Source
-
-- **License:** AGPL-3.0
-- **Source:** [github.com/grafana/grafana](https://github.com/grafana/grafana)
-- **Documentation:** [grafana.com/docs/grafana/latest/](https://grafana.com/docs/grafana/latest/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

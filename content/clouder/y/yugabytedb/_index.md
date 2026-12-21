@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "YugabyteDB Docker image banner"
   capt: "YugabyteDB container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "YugabyteDB Docker image documentation"
   capt: "Run YugabyteDB with Docker"
 draft: false
@@ -33,54 +33,6 @@ source: "https://github.com/yugabyte/yugabyte-db"
 docs: "https://docs.yugabyte.com/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-YugabyteDB is a high-performance, cloud-native distributed SQL database built for PostgreSQL compatibility.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull yugabytedb/yugabyte:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name yugabytedb -p 5433:5433 -p 7000:7000 -p 15433:15433 -v yugabyte_data:/home/yugabyte/yb_data yugabytedb/yugabyte:latest bin/yugabyted start --daemon=false
-```
-
-## Docker Compose
-
-```yaml
-services:
-  yugabytedb:
-    image: yugabytedb/yugabyte:latest
-    container_name: yugabytedb
-    restart: unless-stopped
-    ports:
-      - "5433:5433"
-    volumes:
-      - yugabyte_data:/home/yugabyte/yb_data
-
-volumes:
-  yugabyte_data:
-```
-
-## Volumes & Ports
-
-- **Ports:** 5433 (YSQL/Postgres), 7000 (Master UI), 15433 (YugabyteDB UI)
-- **Volumes:** /home/yugabyte/yb_data — Persistent DB data
-
-## Supported Tags
-
-- `latest`
-- `2024.2.0.0-b145`
-- `2.20`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-- **Documentation:** [docs.yugabyte.com/](https://docs.yugabyte.com/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

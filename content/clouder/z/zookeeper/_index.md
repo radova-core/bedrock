@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Apache ZooKeeper Docker image banner"
   capt: "Apache ZooKeeper container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Apache ZooKeeper Docker image documentation"
   capt: "Run Apache ZooKeeper with Docker"
 draft: false
@@ -33,64 +33,6 @@ source: "https://github.com/31z4/zookeeper-docker"
 docs: "https://zookeeper.apache.org/doc/current/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Apache ZooKeeper is a centralized service for maintaining configuration, naming, and distributed synchronization.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull zookeeper:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name zookeeper -p 2181:2181 -v zk_data:/data zookeeper:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  zookeeper:
-    image: zookeeper:latest
-    container_name: zookeeper
-    restart: unless-stopped
-    ports:
-      - "2181:2181"
-    environment:
-      - ZOO_MY_ID=1
-      - ZOO_SERVERS=change-me
-    volumes:
-      - zk_data:/data
-
-volumes:
-  zk_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `ZOO_MY_ID` | Unique node ID in ensemble | `1` |
-| `ZOO_SERVERS` | Ensemble server list | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 2181 (Client port)
-- **Volumes:** /data — ZooKeeper snapshot data
-
-## Supported Tags
-
-- `latest`
-- `3.9`
-- `3.8`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/31z4/zookeeper-docker](https://github.com/31z4/zookeeper-docker)
-- **Documentation:** [zookeeper.apache.org/doc/current/](https://zookeeper.apache.org/doc/current/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

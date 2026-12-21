@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "SonarQube Docker image banner"
   capt: "SonarQube container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "SonarQube Docker image documentation"
   capt: "Run SonarQube with Docker"
 draft: false
@@ -33,66 +33,6 @@ source: "https://github.com/SonarSource/docker-sonarqube"
 docs: "https://docs.sonarsource.com/sonarqube/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-SonarQube is an automated static analysis platform for continuous inspection of code quality and security.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull sonarqube:lts-community
-```
-
-Run the container:
-
-```bash
-docker run -d --name sonarqube -p 9000:9000 -v sonarqube_data:/opt/sonarqube/data sonarqube:lts-community
-```
-
-## Docker Compose
-
-```yaml
-services:
-  sonarqube:
-    image: sonarqube:lts-community
-    container_name: sonarqube
-    restart: unless-stopped
-    ports:
-      - "9000:9000"
-    environment:
-      - SONAR_JDBC_URL=change-me
-      - SONAR_JDBC_USERNAME=change-me
-      - SONAR_JDBC_PASSWORD=change-me
-    volumes:
-      - sonarqube_data:/opt/sonarqube/data
-
-volumes:
-  sonarqube_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `SONAR_JDBC_URL` | External database JDBC URL | `—` |
-| `SONAR_JDBC_USERNAME` | Database username | `—` |
-| `SONAR_JDBC_PASSWORD` | Database password | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 9000 (Web UI & API)
-- **Volumes:** /opt/sonarqube/data — Persistent data and indices
-
-## Supported Tags
-
-- `lts-community`
-- `community`
-- `latest`
-
-## License & Source
-
-- **License:** LGPL-3.0
-- **Source:** [github.com/SonarSource/docker-sonarqube](https://github.com/SonarSource/docker-sonarqube)
-- **Documentation:** [docs.sonarsource.com/sonarqube/](https://docs.sonarsource.com/sonarqube/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Audacity documentation banner"
   capt: "Documentation for Audacity"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Audacity Flatpak documentation"
   capt: "Getting started with Audacity"
 draft: false
@@ -15,32 +15,6 @@ owner: "Audacity Team"
 description: "Getting started guide and configuration documentation for Audacity (org.audacityteam.Audacity) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **Audacity** (`org.audacityteam.Audacity`).
-
-### First Launch
-
-After installing via Flathub, launch **Audacity** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.audacityteam.Audacity
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.audacityteam.Audacity/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.audacityteam.Audacity
-```
-
-For official documentation, visit [www.audacityteam.org/](https://www.audacityteam.org/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

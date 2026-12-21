@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Audacity Flathub package banner"
   capt: "Audacity Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Audacity package metadata and installation guide"
   capt: "Install Audacity via Flatpak"
 draft: false

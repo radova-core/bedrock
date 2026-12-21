@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "QGIS Flathub package banner"
   capt: "QGIS Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "QGIS package metadata and installation guide"
   capt: "Install QGIS via Flatpak"
 draft: false

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "YACReader Flathub package banner"
   capt: "YACReader Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "YACReader package metadata and installation guide"
   capt: "Install YACReader via Flatpak"
 draft: false

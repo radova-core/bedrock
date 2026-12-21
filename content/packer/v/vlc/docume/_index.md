@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "VLC Media Player documentation banner"
   capt: "Documentation for VLC Media Player"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "VLC Media Player Flatpak documentation"
   capt: "Getting started with VLC Media Player"
 draft: false
@@ -15,32 +15,6 @@ owner: "VideoLAN"
 description: "Getting started guide and configuration documentation for VLC Media Player (org.videolan.VLC) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **VLC Media Player** (`org.videolan.VLC`).
-
-### First Launch
-
-After installing via Flathub, launch **VLC Media Player** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.videolan.VLC
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.videolan.VLC/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.videolan.VLC
-```
-
-For official documentation, visit [www.videolan.org/vlc/](https://www.videolan.org/vlc/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

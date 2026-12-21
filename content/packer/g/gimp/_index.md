@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "GIMP Flathub package banner"
   capt: "GIMP Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "GIMP package metadata and installation guide"
   capt: "Install GIMP via Flatpak"
 draft: false

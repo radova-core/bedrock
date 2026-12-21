@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Traefik Docker image banner"
   capt: "Traefik container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Traefik Docker image documentation"
   capt: "Run Traefik with Docker"
 draft: false
@@ -33,51 +33,6 @@ source: "https://github.com/traefik/traefik-library-image"
 docs: "https://doc.traefik.io/traefik/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Traefik is a modern cloud-native HTTP reverse proxy and load balancer with automatic service discovery.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull traefik:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name traefik -p 80:80 -p 8080:8080 -v /var/run/docker.sock:/var/run/docker.sock:ro traefik:v3.2 --api.insecure=true --providers.docker
-```
-
-## Docker Compose
-
-```yaml
-services:
-  traefik:
-    image: traefik:latest
-    container_name: traefik
-    restart: unless-stopped
-    ports:
-      - "80:80"
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:ro
-```
-
-## Volumes & Ports
-
-- **Ports:** 80 (HTTP), 443 (HTTPS), 8080 (Dashboard)
-- **Volumes:** /var/run/docker.sock — Docker service discovery
-
-## Supported Tags
-
-- `latest`
-- `v3.2`
-- `v3.2-alpine`
-
-## License & Source
-
-- **License:** MIT
-- **Source:** [github.com/traefik/traefik-library-image](https://github.com/traefik/traefik-library-image)
-- **Documentation:** [doc.traefik.io/traefik/](https://doc.traefik.io/traefik/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

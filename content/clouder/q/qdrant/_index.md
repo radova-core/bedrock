@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Qdrant Docker image banner"
   capt: "Qdrant container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Qdrant Docker image documentation"
   capt: "Run Qdrant with Docker"
 draft: false
@@ -33,62 +33,6 @@ source: "https://github.com/qdrant/qdrant"
 docs: "https://qdrant.tech/documentation/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Qdrant is an open-source vector similarity search engine and database built in Rust for AI and RAG workloads.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull qdrant/qdrant:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name qdrant -p 6333:6333 -p 6334:6334 -v qdrant_storage:/qdrant/storage qdrant/qdrant:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  qdrant:
-    image: qdrant/qdrant:latest
-    container_name: qdrant
-    restart: unless-stopped
-    ports:
-      - "6333:6333"
-    environment:
-      - QDRANT__SERVICE__API_KEY=change-me
-    volumes:
-      - qdrant_storage:/qdrant/storage
-
-volumes:
-  qdrant_storage:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `QDRANT__SERVICE__API_KEY` | Optional API key for auth | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 6333 (HTTP REST API), 6334 (gRPC)
-- **Volumes:** /qdrant/storage — Collections and vector indices
-
-## Supported Tags
-
-- `latest`
-- `v1.12.5`
-- `v1.12.5-unprivileged`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant)
-- **Documentation:** [qdrant.tech/documentation/](https://qdrant.tech/documentation/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

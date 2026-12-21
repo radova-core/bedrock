@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Fluentd Docker image banner"
   capt: "Fluentd container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Fluentd Docker image documentation"
   capt: "Run Fluentd with Docker"
 draft: false
@@ -33,61 +33,6 @@ source: "https://github.com/fluent/fluentd-docker-image"
 docs: "https://docs.fluentd.org/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Fluentd is an open-source data collector for unified logging layers across distributed systems.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull fluent/fluentd:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name fluentd -p 24224:24224 -v ./fluentd:/fluentd/etc fluent/fluentd:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  fluentd:
-    image: fluent/fluentd:latest
-    container_name: fluentd
-    restart: unless-stopped
-    ports:
-      - "24224:24224"
-    environment:
-      - FLUENTD_CONF=fluent.conf
-      - FLUENTD_OPT=change-me
-    volumes:
-      - ./fluentd:/fluentd/etc
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `FLUENTD_CONF` | Configuration filename | `fluent.conf` |
-| `FLUENTD_OPT` | Extra CLI options | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 24224 (Forward protocol TCP/UDP)
-- **Volumes:** /fluentd/etc — Configuration files
-
-## Supported Tags
-
-- `latest`
-- `v1.17-1`
-- `edge`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/fluent/fluentd-docker-image](https://github.com/fluent/fluentd-docker-image)
-- **Documentation:** [docs.fluentd.org/](https://docs.fluentd.org/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Kdenlive Flathub package banner"
   capt: "Kdenlive Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Kdenlive package metadata and installation guide"
   capt: "Install Kdenlive via Flatpak"
 draft: false

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "NGINX Docker image banner"
   capt: "NGINX container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "NGINX Docker image documentation"
   capt: "Run NGINX with Docker"
 draft: false
@@ -33,59 +33,6 @@ source: "https://github.com/nginxinc/docker-nginx"
 docs: "https://nginx.org/en/docs/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-NGINX is an open-source HTTP server, reverse proxy, mail proxy, and generic TCP/UDP proxy server.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull nginx:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name nginx -p 8080:80 -v ./html:/usr/share/nginx/html:ro nginx:alpine
-```
-
-## Docker Compose
-
-```yaml
-services:
-  nginx:
-    image: nginx:latest
-    container_name: nginx
-    restart: unless-stopped
-    ports:
-      - "8080:80"
-    environment:
-      - NGINX_ENTRYPOINT_QUIET_LOGS=change-me
-    volumes:
-      - ./html:/usr/share/nginx/html:ro
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `NGINX_ENTRYPOINT_QUIET_LOGS` | Suppress entrypoint startup logs | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 80 (HTTP), 443 (HTTPS)
-- **Volumes:** /usr/share/nginx/html — Static web assets
-
-## Supported Tags
-
-- `latest`
-- `stable`
-- `alpine`
-
-## License & Source
-
-- **License:** BSD-2-Clause
-- **Source:** [github.com/nginxinc/docker-nginx](https://github.com/nginxinc/docker-nginx)
-- **Documentation:** [nginx.org/en/docs/](https://nginx.org/en/docs/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

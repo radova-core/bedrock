@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "HAProxy Docker image banner"
   capt: "HAProxy container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "HAProxy Docker image documentation"
   capt: "Run HAProxy with Docker"
 draft: false
@@ -33,51 +33,6 @@ source: "https://github.com/docker-library/haproxy"
 docs: "https://docs.haproxy.org/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-HAProxy is a high-performance, reliable TCP/HTTP load balancer and reverse proxy server.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull haproxy:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name haproxy -p 80:80 -v ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro haproxy:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  haproxy:
-    image: haproxy:latest
-    container_name: haproxy
-    restart: unless-stopped
-    ports:
-      - "80:80"
-    volumes:
-      - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
-```
-
-## Volumes & Ports
-
-- **Ports:** 80 (HTTP), 443 (HTTPS)
-- **Volumes:** /usr/local/etc/haproxy/haproxy.cfg — Main configuration
-
-## Supported Tags
-
-- `latest`
-- `3.0`
-- `3.0-alpine`
-
-## License & Source
-
-- **License:** GPL-2.0
-- **Source:** [github.com/docker-library/haproxy](https://github.com/docker-library/haproxy)
-- **Documentation:** [docs.haproxy.org/](https://docs.haproxy.org/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

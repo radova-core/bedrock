@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Signal Desktop documentation banner"
   capt: "Documentation for Signal Desktop"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Signal Desktop Flatpak documentation"
   capt: "Getting started with Signal Desktop"
 draft: false
@@ -15,32 +15,6 @@ owner: "Signal Messenger"
 description: "Getting started guide and configuration documentation for Signal Desktop (org.signal.Signal) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **Signal Desktop** (`org.signal.Signal`).
-
-### First Launch
-
-After installing via Flathub, launch **Signal Desktop** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.signal.Signal
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.signal.Signal/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.signal.Signal
-```
-
-For official documentation, visit [signal.org/](https://signal.org/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

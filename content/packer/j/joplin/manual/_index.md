@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Joplin manual banner"
   capt: "Manual page for Joplin"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Joplin CLI and usage manual"
   capt: "Command reference for Joplin"
 draft: false
@@ -15,32 +15,6 @@ owner: "Joplin"
 description: "Command-line reference and usage manual for Joplin (net.cozic.joplin_desktop) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**joplin** — Open-source note-taking and to-do application with synchronization and end-to-end encryption.
-
-## SYNOPSIS
-
-```bash
-flatpak run net.cozic.joplin_desktop [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub net.cozic.joplin_desktop` | Install Joplin from Flathub |
-| `flatpak run net.cozic.joplin_desktop` | Launch Joplin |
-| `flatpak update net.cozic.joplin_desktop` | Update Joplin to the latest version |
-| `flatpak info net.cozic.joplin_desktop` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall net.cozic.joplin_desktop` | Remove Joplin from the system |
-
-## FILES
-
-- `~/.var/app/net.cozic.joplin_desktop/config/` — User configuration files
-- `~/.var/app/net.cozic.joplin_desktop/data/` — Persistent application data
-- `~/.var/app/net.cozic.joplin_desktop/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/laurent22/joplin/issues](https://github.com/laurent22/joplin/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

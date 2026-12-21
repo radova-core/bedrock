@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Mozilla Firefox Flathub package banner"
   capt: "Mozilla Firefox Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Mozilla Firefox package metadata and installation guide"
   capt: "Install Mozilla Firefox via Flatpak"
 draft: false

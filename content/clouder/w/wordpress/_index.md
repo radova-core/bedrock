@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "WordPress Docker image banner"
   capt: "WordPress container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "WordPress Docker image documentation"
   capt: "Run WordPress with Docker"
 draft: false
@@ -33,68 +33,6 @@ source: "https://github.com/docker-library/wordpress"
 docs: "https://developer.wordpress.org/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-WordPress is a widely used open-source content management system for building websites, blogs, and applications.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull wordpress:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name wordpress -p 8080:80 -v wp_data:/var/www/html wordpress:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  wordpress:
-    image: wordpress:latest
-    container_name: wordpress
-    restart: unless-stopped
-    ports:
-      - "8080:80"
-    environment:
-      - WORDPRESS_DB_HOST=db
-      - WORDPRESS_DB_USER=change-me
-      - WORDPRESS_DB_PASSWORD=change-me
-      - WORDPRESS_DB_NAME=wordpress
-    volumes:
-      - wp_data:/var/www/html
-
-volumes:
-  wp_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `WORDPRESS_DB_HOST` | Database hostname | `db` |
-| `WORDPRESS_DB_USER` | Database user | `—` |
-| `WORDPRESS_DB_PASSWORD` | Database password | `—` |
-| `WORDPRESS_DB_NAME` | Database name | `wordpress` |
-
-## Volumes & Ports
-
-- **Ports:** 80 (HTTP)
-- **Volumes:** /var/www/html — Core files, themes, and uploads
-
-## Supported Tags
-
-- `latest`
-- `php8.3-apache`
-- `fpm-alpine`
-
-## License & Source
-
-- **License:** GPL-2.0
-- **Source:** [github.com/docker-library/wordpress](https://github.com/docker-library/wordpress)
-- **Documentation:** [developer.wordpress.org/](https://developer.wordpress.org/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

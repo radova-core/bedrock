@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "LibreOffice Flathub package banner"
   capt: "LibreOffice Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "LibreOffice package metadata and installation guide"
   capt: "Install LibreOffice via Flatpak"
 draft: false

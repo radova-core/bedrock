@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Chromium Flathub package banner"
   capt: "Chromium Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Chromium package metadata and installation guide"
   capt: "Install Chromium via Flatpak"
 draft: false

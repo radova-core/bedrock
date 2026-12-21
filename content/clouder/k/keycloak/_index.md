@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Keycloak Docker image banner"
   capt: "Keycloak container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Keycloak Docker image documentation"
   capt: "Run Keycloak with Docker"
 draft: false
@@ -33,58 +33,6 @@ source: "https://github.com/keycloak/keycloak"
 docs: "https://www.keycloak.org/documentation"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Keycloak is an open-source Identity and Access Management solution with OpenID Connect, OAuth 2.0, and SAML support.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull quay.io/keycloak/keycloak:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name keycloak -p 8080:8080 -e KC_BOOTSTRAP_ADMIN_USERNAME=admin -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:latest start-dev
-```
-
-## Docker Compose
-
-```yaml
-services:
-  keycloak:
-    image: quay.io/keycloak/keycloak:latest
-    container_name: keycloak
-    restart: unless-stopped
-    ports:
-      - "8080:8080"
-    environment:
-      - KC_BOOTSTRAP_ADMIN_USERNAME=change-me
-      - KC_BOOTSTRAP_ADMIN_PASSWORD=change-me
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `KC_BOOTSTRAP_ADMIN_USERNAME` | Bootstrap admin username | `—` |
-| `KC_BOOTSTRAP_ADMIN_PASSWORD` | Bootstrap admin password | `—` |
-
-## Volumes & Ports
-
-- **Ports:** 8080 (HTTP), 8443 (HTTPS)
-
-## Supported Tags
-
-- `latest`
-- `26.0`
-- `25.0`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/keycloak/keycloak](https://github.com/keycloak/keycloak)
-- **Documentation:** [www.keycloak.org/documentation](https://www.keycloak.org/documentation)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

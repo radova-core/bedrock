@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Evince manual banner"
   capt: "Manual page for Evince"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Evince CLI and usage manual"
   capt: "Command reference for Evince"
 draft: false
@@ -15,32 +15,6 @@ owner: "GNOME Project"
 description: "Command-line reference and usage manual for Evince (org.gnome.Evince) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**evince** — Lightweight document viewer supporting PDF, PostScript, DjVu, TIFF, and XPS.
-
-## SYNOPSIS
-
-```bash
-flatpak run org.gnome.Evince [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub org.gnome.Evince` | Install Evince from Flathub |
-| `flatpak run org.gnome.Evince` | Launch Evince |
-| `flatpak update org.gnome.Evince` | Update Evince to the latest version |
-| `flatpak info org.gnome.Evince` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall org.gnome.Evince` | Remove Evince from the system |
-
-## FILES
-
-- `~/.var/app/org.gnome.Evince/config/` — User configuration files
-- `~/.var/app/org.gnome.Evince/data/` — Persistent application data
-- `~/.var/app/org.gnome.Evince/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [gitlab.gnome.org/GNOME/evince/-/issues](https://gitlab.gnome.org/GNOME/evince/-/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

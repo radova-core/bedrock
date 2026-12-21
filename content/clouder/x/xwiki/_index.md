@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "XWiki Docker image banner"
   capt: "XWiki container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "XWiki Docker image documentation"
   capt: "Run XWiki with Docker"
 draft: false
@@ -33,66 +33,6 @@ source: "https://github.com/xwiki/xwiki-docker"
 docs: "https://www.xwiki.org/xwiki/bin/view/Documentation/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-XWiki is a free, open-source enterprise wiki software platform written in Java for collaborative documentation.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull xwiki:lts-postgres-tomcat
-```
-
-Run the container:
-
-```bash
-docker run -d --name xwiki -p 8080:8080 -v xwiki_data:/usr/local/xwiki xwiki:lts-postgres-tomcat
-```
-
-## Docker Compose
-
-```yaml
-services:
-  xwiki:
-    image: xwiki:lts-postgres-tomcat
-    container_name: xwiki
-    restart: unless-stopped
-    ports:
-      - "8080:8080"
-    environment:
-      - DB_USER=xwiki
-      - DB_PASSWORD=change-me
-      - DB_HOST=db
-    volumes:
-      - xwiki_data:/usr/local/xwiki
-
-volumes:
-  xwiki_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `DB_USER` | Database username | `xwiki` |
-| `DB_PASSWORD` | Database password | `—` |
-| `DB_HOST` | Database hostname | `db` |
-
-## Volumes & Ports
-
-- **Ports:** 8080 (HTTP Web UI)
-- **Volumes:** /usr/local/xwiki — Attachments, extensions, and config
-
-## Supported Tags
-
-- `lts-postgres-tomcat`
-- `stable-mysql-tomcat`
-- `latest`
-
-## License & Source
-
-- **License:** LGPL-2.1
-- **Source:** [github.com/xwiki/xwiki-docker](https://github.com/xwiki/xwiki-docker)
-- **Documentation:** [www.xwiki.org/xwiki/bin/view/Documentation/](https://www.xwiki.org/xwiki/bin/view/Documentation/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

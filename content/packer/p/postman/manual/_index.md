@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Postman manual banner"
   capt: "Manual page for Postman"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Postman CLI and usage manual"
   capt: "Command reference for Postman"
 draft: false
@@ -15,32 +15,6 @@ owner: "Postman Inc."
 description: "Command-line reference and usage manual for Postman (com.getpostman.Postman) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**postman** — API platform for building, testing, documenting, and debugging REST and GraphQL APIs.
-
-## SYNOPSIS
-
-```bash
-flatpak run com.getpostman.Postman [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub com.getpostman.Postman` | Install Postman from Flathub |
-| `flatpak run com.getpostman.Postman` | Launch Postman |
-| `flatpak update com.getpostman.Postman` | Update Postman to the latest version |
-| `flatpak info com.getpostman.Postman` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall com.getpostman.Postman` | Remove Postman from the system |
-
-## FILES
-
-- `~/.var/app/com.getpostman.Postman/config/` — User configuration files
-- `~/.var/app/com.getpostman.Postman/data/` — Persistent application data
-- `~/.var/app/com.getpostman.Postman/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/postmanlabs/postman-app-support/issues](https://github.com/postmanlabs/postman-app-support/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

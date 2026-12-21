@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Debian Docker image banner"
   capt: "Debian container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Debian Docker image documentation"
   capt: "Run Debian with Docker"
 draft: false
@@ -33,51 +33,6 @@ source: "https://github.com/debuerreotype/docker-debian-artifacts"
 docs: "https://www.debian.org/doc/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Debian is a free, stable Linux distribution widely used as a base image for production containers.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull debian:latest
-```
-
-Run the container:
-
-```bash
-docker run -it --rm debian:bookworm-slim bash
-```
-
-## Docker Compose
-
-```yaml
-services:
-  debian:
-    image: debian:latest
-    container_name: debian
-    restart: unless-stopped
-    environment:
-      - DEBIAN_FRONTEND=change-me
-    command: ["bash", "-c", "sleep infinity"]
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `DEBIAN_FRONTEND` | Set to noninteractive in builds | `—` |
-
-## Supported Tags
-
-- `latest`
-- `bookworm`
-- `bookworm-slim`
-
-## License & Source
-
-- **License:** DFSG
-- **Source:** [github.com/debuerreotype/docker-debian-artifacts](https://github.com/debuerreotype/docker-debian-artifacts)
-- **Documentation:** [www.debian.org/doc/](https://www.debian.org/doc/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

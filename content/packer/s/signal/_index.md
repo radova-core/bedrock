@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Signal Desktop Flathub package banner"
   capt: "Signal Desktop Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Signal Desktop package metadata and installation guide"
   capt: "Install Signal Desktop via Flatpak"
 draft: false

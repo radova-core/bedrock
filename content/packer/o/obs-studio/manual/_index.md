@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "OBS Studio manual banner"
   capt: "Manual page for OBS Studio"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "OBS Studio CLI and usage manual"
   capt: "Command reference for OBS Studio"
 draft: false
@@ -15,32 +15,6 @@ owner: "OBS Project"
 description: "Command-line reference and usage manual for OBS Studio (com.obsproject.Studio) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**obs-studio** — Free and open-source software for video recording and live streaming.
-
-## SYNOPSIS
-
-```bash
-flatpak run com.obsproject.Studio [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub com.obsproject.Studio` | Install OBS Studio from Flathub |
-| `flatpak run com.obsproject.Studio` | Launch OBS Studio |
-| `flatpak update com.obsproject.Studio` | Update OBS Studio to the latest version |
-| `flatpak info com.obsproject.Studio` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall com.obsproject.Studio` | Remove OBS Studio from the system |
-
-## FILES
-
-- `~/.var/app/com.obsproject.Studio/config/` — User configuration files
-- `~/.var/app/com.obsproject.Studio/data/` — Persistent application data
-- `~/.var/app/com.obsproject.Studio/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/obsproject/obs-studio/issues](https://github.com/obsproject/obs-studio/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

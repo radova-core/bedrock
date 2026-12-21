@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Remmina Flathub package banner"
   capt: "Remmina Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Remmina package metadata and installation guide"
   capt: "Install Remmina via Flatpak"
 draft: false

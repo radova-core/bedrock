@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "OBS Studio Flathub package banner"
   capt: "OBS Studio Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "OBS Studio package metadata and installation guide"
   capt: "Install OBS Studio via Flatpak"
 draft: false

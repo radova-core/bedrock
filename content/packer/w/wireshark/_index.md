@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Wireshark Flathub package banner"
   capt: "Wireshark Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Wireshark package metadata and installation guide"
   capt: "Install Wireshark via Flatpak"
 draft: false

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Evince documentation banner"
   capt: "Documentation for Evince"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Evince Flatpak documentation"
   capt: "Getting started with Evince"
 draft: false
@@ -15,32 +15,6 @@ owner: "GNOME Project"
 description: "Getting started guide and configuration documentation for Evince (org.gnome.Evince) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **Evince** (`org.gnome.Evince`).
-
-### First Launch
-
-After installing via Flathub, launch **Evince** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.gnome.Evince
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.gnome.Evince/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.gnome.Evince
-```
-
-For official documentation, visit [apps.gnome.org/Evince/](https://apps.gnome.org/Evince/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

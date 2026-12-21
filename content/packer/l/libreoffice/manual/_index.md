@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "LibreOffice manual banner"
   capt: "Manual page for LibreOffice"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "LibreOffice CLI and usage manual"
   capt: "Command reference for LibreOffice"
 draft: false
@@ -15,32 +15,6 @@ owner: "The Document Foundation"
 description: "Command-line reference and usage manual for LibreOffice (org.libreoffice.LibreOffice) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**libreoffice** — Comprehensive, open-source office suite including Writer, Calc, Impress, Draw, and Base.
-
-## SYNOPSIS
-
-```bash
-flatpak run org.libreoffice.LibreOffice [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub org.libreoffice.LibreOffice` | Install LibreOffice from Flathub |
-| `flatpak run org.libreoffice.LibreOffice` | Launch LibreOffice |
-| `flatpak update org.libreoffice.LibreOffice` | Update LibreOffice to the latest version |
-| `flatpak info org.libreoffice.LibreOffice` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall org.libreoffice.LibreOffice` | Remove LibreOffice from the system |
-
-## FILES
-
-- `~/.var/app/org.libreoffice.LibreOffice/config/` — User configuration files
-- `~/.var/app/org.libreoffice.LibreOffice/data/` — Persistent application data
-- `~/.var/app/org.libreoffice.LibreOffice/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [bugs.documentfoundation.org/](https://bugs.documentfoundation.org/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

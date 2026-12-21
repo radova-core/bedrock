@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "uGet Flathub package banner"
   capt: "uGet Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "uGet package metadata and installation guide"
   capt: "Install uGet via Flatpak"
 draft: false

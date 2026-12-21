@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Inkscape manual banner"
   capt: "Manual page for Inkscape"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Inkscape CLI and usage manual"
   capt: "Command reference for Inkscape"
 draft: false
@@ -15,32 +15,6 @@ owner: "Inkscape Project"
 description: "Command-line reference and usage manual for Inkscape (org.inkscape.Inkscape) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**inkscape** — Professional open-source vector graphics editor for Linux, Windows, and macOS.
-
-## SYNOPSIS
-
-```bash
-flatpak run org.inkscape.Inkscape [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub org.inkscape.Inkscape` | Install Inkscape from Flathub |
-| `flatpak run org.inkscape.Inkscape` | Launch Inkscape |
-| `flatpak update org.inkscape.Inkscape` | Update Inkscape to the latest version |
-| `flatpak info org.inkscape.Inkscape` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall org.inkscape.Inkscape` | Remove Inkscape from the system |
-
-## FILES
-
-- `~/.var/app/org.inkscape.Inkscape/config/` — User configuration files
-- `~/.var/app/org.inkscape.Inkscape/data/` — Persistent application data
-- `~/.var/app/org.inkscape.Inkscape/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [gitlab.com/inkscape/inkscape/-/issues](https://gitlab.com/inkscape/inkscape/-/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

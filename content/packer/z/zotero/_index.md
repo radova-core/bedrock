@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Zotero Flathub package banner"
   capt: "Zotero Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Zotero package metadata and installation guide"
   capt: "Install Zotero via Flatpak"
 draft: false

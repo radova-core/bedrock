@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "GIMP manual banner"
   capt: "Manual page for GIMP"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "GIMP CLI and usage manual"
   capt: "Command reference for GIMP"
 draft: false
@@ -15,32 +15,6 @@ owner: "GIMP Team"
 description: "Command-line reference and usage manual for GIMP (org.gimp.GIMP) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**gimp** — GNU Image Manipulation Program for photo retouching, image composition, and authoring.
-
-## SYNOPSIS
-
-```bash
-flatpak run org.gimp.GIMP [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub org.gimp.GIMP` | Install GIMP from Flathub |
-| `flatpak run org.gimp.GIMP` | Launch GIMP |
-| `flatpak update org.gimp.GIMP` | Update GIMP to the latest version |
-| `flatpak info org.gimp.GIMP` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall org.gimp.GIMP` | Remove GIMP from the system |
-
-## FILES
-
-- `~/.var/app/org.gimp.GIMP/config/` — User configuration files
-- `~/.var/app/org.gimp.GIMP/data/` — Persistent application data
-- `~/.var/app/org.gimp.GIMP/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [gitlab.gnome.org/GNOME/gimp/-/issues](https://gitlab.gnome.org/GNOME/gimp/-/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

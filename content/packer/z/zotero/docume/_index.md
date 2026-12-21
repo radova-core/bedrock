@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Zotero documentation banner"
   capt: "Documentation for Zotero"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Zotero Flatpak documentation"
   capt: "Getting started with Zotero"
 draft: false
@@ -15,32 +15,6 @@ owner: "Corporation for Digital Scholarship"
 description: "Getting started guide and configuration documentation for Zotero (org.zotero.Zotero) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **Zotero** (`org.zotero.Zotero`).
-
-### First Launch
-
-After installing via Flathub, launch **Zotero** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.zotero.Zotero
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.zotero.Zotero/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.zotero.Zotero
-```
-
-For official documentation, visit [www.zotero.org/](https://www.zotero.org/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

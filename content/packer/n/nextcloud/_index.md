@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Nextcloud Desktop Flathub package banner"
   capt: "Nextcloud Desktop Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Nextcloud Desktop package metadata and installation guide"
   capt: "Install Nextcloud Desktop via Flatpak"
 draft: false

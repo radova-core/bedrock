@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Redis Docker image banner"
   capt: "Redis container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Redis Docker image documentation"
   capt: "Run Redis with Docker"
 draft: false
@@ -33,54 +33,6 @@ source: "https://github.com/docker-library/redis"
 docs: "https://redis.io/docs/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Redis is an open-source, in-memory data structure store used as a database, cache, and message broker.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull redis:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name redis -p 6379:6379 -v redis_data:/data redis:7-alpine
-```
-
-## Docker Compose
-
-```yaml
-services:
-  redis:
-    image: redis:latest
-    container_name: redis
-    restart: unless-stopped
-    ports:
-      - "6379:6379"
-    volumes:
-      - redis_data:/data
-
-volumes:
-  redis_data:
-```
-
-## Volumes & Ports
-
-- **Ports:** 6379 (Redis protocol)
-- **Volumes:** /data — RDB snapshots and AOF files
-
-## Supported Tags
-
-- `latest`
-- `7`
-- `7-alpine`
-
-## License & Source
-
-- **License:** RSALv2 / SSPLv1
-- **Source:** [github.com/docker-library/redis](https://github.com/docker-library/redis)
-- **Documentation:** [redis.io/docs/](https://redis.io/docs/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

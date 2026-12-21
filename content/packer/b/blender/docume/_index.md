@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Blender documentation banner"
   capt: "Documentation for Blender"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Blender Flatpak documentation"
   capt: "Getting started with Blender"
 draft: false
@@ -15,32 +15,6 @@ owner: "Blender Foundation"
 description: "Getting started guide and configuration documentation for Blender (org.blender.Blender) on Flathub."
 ---
 
-## Getting Started
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-This page provides dummy documentation for **Blender** (`org.blender.Blender`).
-
-### First Launch
-
-After installing via Flathub, launch **Blender** from your desktop application menu or via terminal:
-
-```bash
-flatpak run org.blender.Blender
-```
-
-### Configuration & Data
-
-Flatpak stores application data and user configuration inside the sandbox directory:
-
-```text
-~/.var/app/org.blender.Blender/
-```
-
-### Permissions
-
-Inspect granted permissions using:
-
-```bash
-flatpak info --show-permissions org.blender.Blender
-```
-
-For official documentation, visit [www.blender.org/](https://www.blender.org/).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

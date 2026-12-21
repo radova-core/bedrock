@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Xournal++ manual banner"
   capt: "Manual page for Xournal++"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Xournal++ CLI and usage manual"
   capt: "Command reference for Xournal++"
 draft: false
@@ -15,32 +15,6 @@ owner: "Xournal++ Team"
 description: "Command-line reference and usage manual for Xournal++ (com.github.xournalpp.xournalpp) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**xournalpp** — Handwriting note-taking software with PDF annotation support and stylus input.
-
-## SYNOPSIS
-
-```bash
-flatpak run com.github.xournalpp.xournalpp [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub com.github.xournalpp.xournalpp` | Install Xournal++ from Flathub |
-| `flatpak run com.github.xournalpp.xournalpp` | Launch Xournal++ |
-| `flatpak update com.github.xournalpp.xournalpp` | Update Xournal++ to the latest version |
-| `flatpak info com.github.xournalpp.xournalpp` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall com.github.xournalpp.xournalpp` | Remove Xournal++ from the system |
-
-## FILES
-
-- `~/.var/app/com.github.xournalpp.xournalpp/config/` — User configuration files
-- `~/.var/app/com.github.xournalpp.xournalpp/data/` — Persistent application data
-- `~/.var/app/com.github.xournalpp.xournalpp/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/xournalpp/xournalpp/issues](https://github.com/xournalpp/xournalpp/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

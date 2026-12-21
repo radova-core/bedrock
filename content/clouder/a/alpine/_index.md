@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Alpine Linux Docker image banner"
   capt: "Alpine Linux container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Alpine Linux Docker image documentation"
   capt: "Run Alpine Linux with Docker"
 draft: false
@@ -33,43 +33,6 @@ source: "https://github.com/alpinelinux/docker-alpine"
 docs: "https://wiki.alpinelinux.org/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-A minimal Docker image based on Alpine Linux with a complete package index and only ~5 MB in size.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull alpine:latest
-```
-
-Run the container:
-
-```bash
-docker run -it --rm alpine:latest sh
-```
-
-## Docker Compose
-
-```yaml
-services:
-  alpine:
-    image: alpine:latest
-    container_name: alpine
-    restart: unless-stopped
-    command: ["sh", "-c", "sleep infinity"]
-```
-
-## Supported Tags
-
-- `latest`
-- `3.21`
-- `3.20`
-
-## License & Source
-
-- **License:** MIT
-- **Source:** [github.com/alpinelinux/docker-alpine](https://github.com/alpinelinux/docker-alpine)
-- **Documentation:** [wiki.alpinelinux.org/](https://wiki.alpinelinux.org/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

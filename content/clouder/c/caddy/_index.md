@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:13:41Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Caddy Docker image banner"
   capt: "Caddy container image"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Caddy Docker image documentation"
   capt: "Run Caddy with Docker"
 draft: false
@@ -33,62 +33,6 @@ source: "https://github.com/caddyserver/caddy-docker"
 docs: "https://caddyserver.com/docs/"
 ---
 
-## Overview
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Caddy is an extensible, enterprise-ready, open-source web server with automatic HTTPS written in Go.
-
-## Quick Start
-
-Pull the image:
-
-```bash
-docker pull caddy:latest
-```
-
-Run the container:
-
-```bash
-docker run -d --name caddy -p 80:80 -p 443:443 -v caddy_data:/data caddy:latest
-```
-
-## Docker Compose
-
-```yaml
-services:
-  caddy:
-    image: caddy:latest
-    container_name: caddy
-    restart: unless-stopped
-    ports:
-      - "80:80"
-    environment:
-      - CADDY_ADMIN=:2019
-    volumes:
-      - caddy_data:/data
-
-volumes:
-  caddy_data:
-```
-
-## Environment Variables
-
-| Variable | Description | Default |
-| --- | --- | --- |
-| `CADDY_ADMIN` | Admin API listen address | `:2019` |
-
-## Volumes & Ports
-
-- **Ports:** 80 (HTTP), 443 (HTTPS)
-- **Volumes:** /data — Certificates and persistent state
-
-## Supported Tags
-
-- `latest`
-- `2`
-- `2-alpine`
-
-## License & Source
-
-- **License:** Apache-2.0
-- **Source:** [github.com/caddyserver/caddy-docker](https://github.com/caddyserver/caddy-docker)
-- **Documentation:** [caddyserver.com/docs/](https://caddyserver.com/docs/)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

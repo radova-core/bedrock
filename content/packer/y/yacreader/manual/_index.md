@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "YACReader manual banner"
   capt: "Manual page for YACReader"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "YACReader CLI and usage manual"
   capt: "Command reference for YACReader"
 draft: false
@@ -15,32 +15,6 @@ owner: "YACReader"
 description: "Command-line reference and usage manual for YACReader (com.yacreader.YACReader) Flatpak package."
 ---
 
-## NAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-**yacreader** — Cross-platform comic reader with support for multiple archive formats and library management.
-
-## SYNOPSIS
-
-```bash
-flatpak run com.yacreader.YACReader [OPTIONS]
-```
-
-## COMMON COMMANDS
-
-| Command | Description |
-| --- | --- |
-| `flatpak install flathub com.yacreader.YACReader` | Install YACReader from Flathub |
-| `flatpak run com.yacreader.YACReader` | Launch YACReader |
-| `flatpak update com.yacreader.YACReader` | Update YACReader to the latest version |
-| `flatpak info com.yacreader.YACReader` | Display installed version, runtime, and commit metadata |
-| `flatpak uninstall com.yacreader.YACReader` | Remove YACReader from the system |
-
-## FILES
-
-- `~/.var/app/com.yacreader.YACReader/config/` — User configuration files
-- `~/.var/app/com.yacreader.YACReader/data/` — Persistent application data
-- `~/.var/app/com.yacreader.YACReader/cache/` — Temporary cache files
-
-## BUGS
-
-Report issues at [github.com/YACReader/yacreader/issues](https://github.com/YACReader/yacreader/issues).
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

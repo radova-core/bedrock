@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Blender Flathub package banner"
   capt: "Blender Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Blender package metadata and installation guide"
   capt: "Install Blender via Flatpak"
 draft: false

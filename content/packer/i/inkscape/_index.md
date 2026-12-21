@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "Inkscape Flathub package banner"
   capt: "Inkscape Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "Inkscape package metadata and installation guide"
   capt: "Install Inkscape via Flatpak"
 draft: false

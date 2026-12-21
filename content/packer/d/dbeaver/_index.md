@@ -1,11 +1,11 @@
 ---
 date: 2026-12-21T13:29:58Z
 feat:
-  file: ""
+  file: "cover.jpg"
   desc: "DBeaver Community Flathub package banner"
   capt: "DBeaver Community Flatpak application"
 meta:
-  file: ""
+  file: "image.webp"
   desc: "DBeaver Community package metadata and installation guide"
   capt: "Install DBeaver Community via Flatpak"
 draft: false
