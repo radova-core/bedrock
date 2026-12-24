@@ -1,5 +1,5 @@
 ---
-title: "Geting Started"
+title: "Indonesia"
 heros:
     lead_bold: Learn by Doing,
     lead_base: Not Just Watching
