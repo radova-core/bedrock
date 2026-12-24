@@ -14,8 +14,8 @@
 {{- end -}}
 
 {{- if $entries -}}
-    <section class="library xs:py-8 md:py-12" aria-label="Manual Index">
-        <div class="wrap">
+    <section class="clouder xs:py-8 md:py-12" aria-label="Manual Index">
+        <div class="wrap-mans">
             <div class="docs-head flex flex-wrap items-center justify-between xs:gap-4 xs:pb-4 xs:mb-8">
                 <span class="kicker ff-mono uppercase fw-700 xs:text-xs">02 // MANUAL INDEX</span>
                 <span class="meta-count ff-mono uppercase xs:text-xss">A–Z Guides</span>
@@ -50,7 +50,7 @@
                     </div>
                 </div>
 
-                <div class="manual-body xs:col-span-1 lg:col-span-8">
+                <div class=" xs:col-span-1 lg:col-span-8">
                     {{- $mnum := 0 -}}
                     <ul id="manual-list" class="index-list">
                         {{- range $entries -}}

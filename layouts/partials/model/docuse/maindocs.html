@@ -21,7 +21,6 @@
                 <ul class="atlas-list xs:col-span-1 lg:col-span-5">
                     {{- range $i, $sec := $sections -}}
                         {{- $dnum := add $i 1 -}}
-                        {{- $code := printf "CH.%02d" $dnum -}}
                         {{- $cover := "" -}}
                         {{- with $sec.Resources.Get "cover.webp" -}}
                             {{- $cover = .RelPermalink -}}
@@ -30,9 +29,6 @@
                         <li
                             class="atlas-item xs:py-5 xs:px-4"
                             data-atlas-item
-                            data-atlas-code="{{ $code }}"
-                            data-atlas-title="{{ $sec.Title }}"
-                            data-atlas-cover="{{ $cover }}"
                             data-atlas-url="{{ $sec.RelPermalink }}"
                             {{- if eq $i 0 }} data-active="true"{{- end }}
                         >
