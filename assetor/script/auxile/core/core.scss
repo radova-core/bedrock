@@ -70,6 +70,14 @@ $radius: (
 	"all": 9999px,
 );
 
+// Border Radius
+$ratio: (
+	"wide": 19/6,
+	"base": 4/3,
+	"book": 4/7,
+	"boxs": 1/1,
+);
+
 // Box Shadow
 $shadows: (
 	"null": none,
@@ -183,12 +191,24 @@ $shadows: (
 	.#{$sel-prefix}w-2-3 { width: 66.666667%; }
 	.#{$sel-prefix}w-1-4 { width: 25%; }
 	.#{$sel-prefix}w-3-4 { width: 75%; }
+	
+	// Section
+	#{$sel-prefix}section, #{$sel-prefix}header, #{$sel-prefix}footer { padding-inline: var(--hero-gaps); }
+	.#{$sel-prefix}section-gaps { padding-inline: var(--hero-gaps); }
+
 
 	// Font Size & Line Height
 	@each $key, $vals in $font-sizes {
 		.#{$sel-prefix}text-#{$key} {
 			font-size: list.nth($vals, 1);
 			line-height: list.nth($vals, 2);
+		}
+	}
+
+	// image aspect ratio
+	@each $key, $vals in $ratio {
+		.#{$sel-prefix}image-#{$key} {
+			aspect-ratio: $vals;
 		}
 	}
 
@@ -203,6 +223,7 @@ $shadows: (
 	.#{$sel-prefix}text-al { text-align: left; }
 	.#{$sel-prefix}text-ac { text-align: center; }
 	.#{$sel-prefix}text-ar { text-align: right; }
+
 
 	// Border Radius
 	@each $key, $val in $radius {

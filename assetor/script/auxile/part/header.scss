@@ -2,7 +2,6 @@ header {
     min-height: 58px;
     box-sizing: border-box;
     background: var(--surface-900);
-    padding-inline: var(--section-gaps);
     border-bottom: 1px solid var(--border-line);
 }
 
@@ -22,7 +21,6 @@ header {
     flex-grow: 1;
     min-width: 11rem;
     top: calc(100% + 0.5rem);
-    inset-inline-end: var(--section-gaps);
     background: var(--surface-900);
 
     .nav-list a {
