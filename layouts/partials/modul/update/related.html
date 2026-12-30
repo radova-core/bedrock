@@ -1,0 +1,42 @@
+    {{- $current := .Permalink -}}
+    {{- $related := (where (where site.RegularPages "Section" "update") "Permalink" "ne" $current).ByDate.Reverse | first 3 -}}
+
+    {{- if gt (len $related) 0 -}}
+    <section class="st-related xs:mt-8 xs:pt-6 lg:mt-0 lg:pt-0" aria-labelledby="related-heading">
+        <div class="head flex items-center justify-between xs:mb-6">
+            <h2 id="related-heading" class="ff-mono uppercase fw-700 xs:text-xs xs:pb-1">
+                Related Updates
+            </h2>
+        </div>
+
+        <ul class="main relative xs:ml-2">
+            {{- range $related -}}
+            <li class="flex xs:mb-6">
+                <div class="mark absolute round-all"></div>
+                <a class="card block w-full xs:pl-6" href="{{ .RelPermalink }}">
+                    <div class="meta flex flex-wrap items-center justify-between xs:gap-2 xs:mb-2">
+                        <time class="dates ff-mono xs:text-xss uppercase fw-600" datetime="{{ .Date.Format "2006-01-02" }}">
+                            {{ .Date.Format "02 Jan 2006" }}
+                        </time>
+                        <span class="read-time ff-mono xs:text-xss uppercase fw-600">
+                            {{ .ReadingTime }} min read
+                        </span>
+                    </div>
+
+                    <h3 class="title fw-700 xs:text-md xs:mb-2">{{ .Title }}</h3>
+
+                    {{- with .Description -}}
+                        <p class="desc xs:text-xs">{{ . | plainify | truncate 110 }}</p>
+                    {{- end -}}
+                </a>
+            </li>
+            {{- end -}}
+
+            <li class="flex">
+                <a class="action inline-flex items-center fw-600 xs:text-sm xs:gap-1" href="{{ "/update/" | relLangURL }}">
+                    Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
+                </a>
+            </li>
+        </ul>
+    </section>
+    {{- end -}}
