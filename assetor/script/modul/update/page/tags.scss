@@ -1,0 +1,19 @@
+.article-tags {
+    border-top: 1px solid var(--border-line);
+
+    .tags-label {
+        color: var(--text-primary-400);
+        letter-spacing: 0.08em;
+    }
+
+    .tag-pill {
+        color: var(--text-primary-900);
+        background: var(--surface-800);
+        border: 1px solid var(--border-card);
+    }
+
+    .tag-pill:hover {
+        color: var(--red-600);
+        border-color: var(--red-600);
+    }
+}

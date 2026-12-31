@@ -1,0 +1,12 @@
+{{- with .GetTerms "terms" -}}
+<footer class="article-tags xs:mt-8 xs:pt-6" aria-label="Article topics">
+    <p class="tags-label ff-mono uppercase fw-700 xs:text-xss xs:mb-3">Topics</p>
+    <div class="flex flex-wrap items-center xs:gap-2">
+        {{- range . -}}
+            <a class="tag-pill ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss round-all" href="{{ .RelPermalink }}">
+                {{ .LinkTitle }}
+            </a>
+        {{- end -}}
+    </div>
+</footer>
+{{- end -}}
