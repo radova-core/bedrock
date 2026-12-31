@@ -30,6 +30,25 @@ const activateAtlasItem = (item) => {
 };
 
 document.addEventListener("click", (event) => {
+    // 0. Toggle Sidebar (Mobile)
+    const sideBtn = event.target.closest("#side-toggle");
+    const sidebar = document.getElementById("doc-sidebar");
+    const backdrop = document.getElementById("side-backdrop");
+
+    if (sideBtn && sidebar) {
+        const open = sidebar.classList.toggle("is-open");
+        backdrop?.classList.toggle("hidden", !open);
+        sideBtn.setAttribute("aria-expanded", String(open));
+        return;
+    }
+
+    if (event.target.closest("#side-close, #side-backdrop") && sidebar) {
+        sidebar.classList.remove("is-open");
+        backdrop?.classList.add("hidden");
+        document.getElementById("side-toggle")?.setAttribute("aria-expanded", "false");
+        return;
+    }
+
     // 1. Switch Tab Sidebar (Manual | Package)
     const tab = event.target.closest("[data-side-tab]");
     if (tab) {
@@ -104,5 +123,8 @@ document.addEventListener("mouseover", (event) => {
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
         closeDropdowns();
+        document.getElementById("doc-sidebar")?.classList.remove("is-open");
+        document.getElementById("side-backdrop")?.classList.add("hidden");
+        document.getElementById("side-toggle")?.setAttribute("aria-expanded", "false");
     }
 });

@@ -5,7 +5,6 @@
         padding-inline: var(--section-gaps);
     }
 
-    .side-col,
     .manual-col,
     .atlas-stage {
         top: 6rem;
@@ -21,26 +20,6 @@
 
         .desc {
             color: var(--text-primary-400);
-        }
-    }
-
-    // Kiri: Tab Switch Manual | Package (Single Page)
-    .side-tabs {
-        border-bottom: 1px solid var(--border-line);
-    }
-
-    .side-tab {
-        background: transparent;
-        border: 0;
-        border-bottom: 2px solid transparent;
-        color: var(--text-primary-400);
-        cursor: pointer;
-        transition: color 0.16s ease, border-color 0.16s ease;
-
-        &:hover,
-        &[aria-selected="true"] {
-            color: var(--text-primary-900);
-            border-bottom-color: var(--red-600);
         }
     }
 
