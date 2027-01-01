@@ -4,7 +4,7 @@
     {{- $count := len $items -}}
     {{- $lastIdx := sub $count 1 -}}
 
-    <section class="raileds xs:py-8 md:py-12" aria-labelledby="rail-heading">
+    <section class="raileds" aria-labelledby="rail-heading">
         <div class="wrap">
             {{- if gt $count 0 -}}
                 {{- range $i, $item := $items -}}
@@ -24,24 +24,24 @@
                                 <i class="ph {{ $icon }} xs:text-xl md:text-2xl" aria-hidden="true"></i>
                             </span>
                             {{- if $hasTrack -}}
-                                <span class="line relative xs:my-2 md:mb-0">
+                                <span class="line relative">
                                     <span class="fill block w-full" style="transform: scaleY(0);"></span>
                                 </span>
                             {{- end -}}
                         </div>
 
-                        <div class="body xs:col-span-10 xs:pt-1 xs:pb-8 md:col-span-8 md:pb-12 xl:col-span-8">
+                        <div class="body xs:col-span-10 xs:pt-1 md:col-span-8 xl:col-span-8">
                             <div class="title xs:block xs:mb-3 md:hidden">
                                 <h3 class="fw-500 xs:text-lg">{{ $item.name }}</h3>
                                 <p>Chapter</p>
                             </div>
 
                             {{- with $item.lead -}}
-                                <h4 class="fw-400 xs:text-xl xs:mb-3 md:text-2xl">{{ . }}</h4>
+                                <h4 class="fw-400 xs:text-xl md:text-2xl">{{ . }}</h4>
                             {{- end -}}
 
                             {{- range $item.desc -}}
-                                <p class="xs:text-md xs:mb-4">{{ . }}</p>
+                                <p class="xs:text-md">{{ . }}</p>
                             {{- end -}}
 
                             {{/*

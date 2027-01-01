@@ -1,12 +1,22 @@
 .diciple {
     padding-inline: var(--section-gaps);
+    padding-block: var(--gr-xl);
 
     .wrap {
         gap: 1px;
     }
 
-    .iter { 
-        color: var(--red-600); 
+    .boxs {
+        padding: var(--gr-lg);
+    }
+
+    h3 {
+        margin-bottom: var(--gr-sm);
+    }
+
+    .iter {
+        color: var(--red-600);
+        margin-bottom: var(--gr-2xs);
     }
 
     .lead { 

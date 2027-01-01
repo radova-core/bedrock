@@ -1,10 +1,20 @@
 .raileds {
     color: var(--text-primary-900);
     background: var(--surface-900);
+    padding-block: var(--gr-xl);
 
-    .wrap { padding-inline: var(--section-gaps); }
-    .rule-muted { border: 0; }
-    .row:last-child .body { padding-bottom: 0; }
+    .wrap {
+        padding-inline: var(--section-gaps);
+    }
+    .title h3 {
+        margin-bottom: var(--gr-3xs);
+    }
+    .rule-muted {
+        border: 0;
+    }
+    .row:last-child .body {
+        padding-bottom: 0;
+    }
 
     .ring {
         inline-size: 2.5rem;
@@ -14,13 +24,16 @@
         box-shadow: inset 0 0 0 1px var(--border-card);
         transition: box-shadow 0.2s ease;
 
-        &.is-active { box-shadow: inset 0 0 0 1.5px var(--text-accents-600); }
+        &.is-active {
+            box-shadow: inset 0 0 0 1.5px var(--text-accents-600);
+        }
     }
 
     .line {
         flex: 1 1 auto;
         inline-size: 1.5px;
         min-block-size: 3rem;
+        margin-block: var(--gr-xs);
         background: var(--border-line);
         overflow: hidden;
     }
@@ -32,23 +45,51 @@
         will-change: transform;
     }
 
-    .body p { color: var(--text-primary-400); }
+    .body p {
+        color: var(--text-primary-400);
+    }
+    .body {
+        padding-bottom: var(--gr-xl);
+    }
+    .body h4 {
+        margin-bottom: var(--gr-sm);
+    }
+    .body p + p {
+        margin-top: var(--gr-sm);
+    }
 
     .cta {
         color: var(--text-accents-600);
-        &:hover, &:focus-visible { color: var(--red-900); text-decoration: underline; }
-        .ph-arrow-right { transition: transform 0.16s ease; }
-        &:hover .ph-arrow-right { transform: translateX(0.25rem); }
+        &:hover, &:focus-visible {
+            color: var(--red-900);
+            text-decoration: underline;
+        }
+        .ph-arrow-right {
+            transition: transform 0.16s ease;
+        }
+        &:hover .ph-arrow-right {
+            transform: translateX(0.25rem);
+        }
     }
 }
 
 :root[data-theme="dark"] .raileds {
-    .body p { color: var(--text-primary-800); }
-    .ring { background: var(--surface-800); }
-    .cta:hover, .cta:focus-visible { color: var(--red-500); }
+    .body p {
+        color: var(--text-primary-800);
+    }
+    .ring {
+        background: var(--surface-800);
+    }
+    .cta:hover, .cta:focus-visible {
+        color: var(--red-500);
+    }
 }
 
 html[dir="rtl"] .raileds .cta {
-    .ph-arrow-right { transform: scaleX(-1); }
-    &:hover .ph-arrow-right { transform: scaleX(-1) translateX(0.25rem); }
+    .ph-arrow-right {
+        transform: scaleX(-1);
+    }
+    &:hover .ph-arrow-right {
+        transform: scaleX(-1) translateX(0.25rem);
+    }
 }

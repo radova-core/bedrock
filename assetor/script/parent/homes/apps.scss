@@ -1,19 +1,50 @@
-.feature {                                                                                                                                                     
-    border-top: 2px solid var(--red-900);                                                                                                                      
+.feature {
+    border-top: 2px solid var(--red-900);
     border-bottom: 2px solid var(--red-900);
 
-    .wrap { 
-        padding-inline: var(--section-gaps); 
+    .wrap {
+        padding-inline: var(--section-gaps);
+        padding-block: var(--gr-xl);
     }
-    .icon { 
-        color: var(--red-600); 
+
+    .main {
+        gap: var(--gr-md);
+        padding-bottom: var(--gr-md);
+        margin-bottom: var(--gr-lg);
     }
-    .base { 
-        color: var(--red-900); 
+
+    .subs {
+        gap: var(--gr-lg);
+
+        .card {
+            padding-top: var(--gr-sm);
+            margin-bottom: var(--gr-sm);
+        }
+
+        .head {
+            gap: var(--gr-xs);
+        }
     }
-    .desc { color: var(--text-primary-400); }
+
+    .stat {
+        margin-bottom: var(--gr-sm);
+    }
+
+    .icon {
+        color: var(--red-600);
+    }
+
+    .base {
+        color: var(--red-900);
+    }
+
+    .desc {
+        color: var(--text-primary-400);
+    }
 
     .chip {
+        gap: var(--gr-xs);
+        padding: var(--gr-2xs) var(--gr-sm);
         color: var(--text-primary-400);
         background: var(--surface-600);
         border: 1px solid var(--border-line);
@@ -32,8 +63,8 @@
             background: var(--surface-500);
             border-color: var(--border-over);
 
-            &::before { 
-                background: var(--red-600); 
+            &::before {
+                background: var(--red-600);
             }
         }
     }

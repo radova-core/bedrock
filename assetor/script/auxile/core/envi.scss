@@ -13,8 +13,16 @@
 
         // spacing
         --section-gaps: max(16px, calc((100% - var(--container-max, 1200px)) / 2));
+        --gr-3xs: 2px;
+        --gr-2xs: 3px;
+        --gr-xs: 5px;
+        --gr-sm: 8px;
+        --gr-md: 13px;
+        --gr-lg: 21px;
+        --gr-xl: 34px;
+        --gr-2xl: 55px;
     }
-    
+
     /* ---- tokens.css ---- */
     :root {
         color-scheme: light;
@@ -92,6 +100,18 @@
             --container-max: 540px;
         }
     }
+    @media (min-width: 640px) {
+        :root {
+            --gr-3xs: 3px;
+            --gr-2xs: 5px;
+            --gr-xs: 8px;
+            --gr-sm: 13px;
+            --gr-md: 21px;
+            --gr-lg: 34px;
+            --gr-xl: 55px;
+            --gr-2xl: 89px;
+        }
+    }
     @media (min-width: 768px) {
         :root {
             --container-max: min(92vw, 920px);
@@ -100,6 +120,14 @@
     @media (min-width: 1024px) {
         :root {
             --container-max: min(94vw, 1080px);
+            --gr-3xs: 5px;
+            --gr-2xs: 8px;
+            --gr-xs: 13px;
+            --gr-sm: 21px;
+            --gr-md: 34px;
+            --gr-lg: 55px;
+            --gr-xl: 89px;
+            --gr-2xl: 144px;
         }
     }
     @media (min-width: 1280px) {

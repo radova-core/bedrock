@@ -15,3 +15,14 @@
         color: var(--red-900);
     }
 }
+
+@layer components {
+    .lead-one {
+        .wrap {
+            padding-block: var(--gr-xl);
+        }
+        .main {
+            padding-block: var(--gr-md);
+        }
+    }
+}
