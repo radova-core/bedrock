@@ -1,16 +1,16 @@
 <section class="docuse divider py-xl" aria-label="Chapters Documentation">
     
     <div class="head flex flex-wrap items-center justify-between gap-sm pb-sm mb-lg">
-        <h2 class="lead uppercase fw-600 text-2xl">DOCUMENTATION</h2>
-        <span class="type ff-mono uppercase text-sm">(1) // SELECT CHAPTER</span>
+        <h2 class="lead uppercase fw-600 xs:text-xl md:text-2xl">DOCUMENTATION</h2>
+        <span class="type ff-mono uppercase xs:text-xs md:text-sm">(1) // SELECT CHAPTER</span>
     </div>
    
     {{- with site.GetPage "/docuse" -}}
-    <ul class="list grid grid-cols-3 gap-lg">
+    <ul class="list grid xs:grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg">
         {{- range .Sections.ByParam "sorts" -}}
         <li class="item">
             <a href="{{ .RelPermalink }}"><article>
-                <div class="flex items-center justify-between mb-md">
+                <div class="flex flex-wrap items-center justify-between gap-xs mb-md">
                     <h2 class="chap inline-flex items-center gap-xs fw-700 uppercase xs:text-lg md:text-xl">
                         {{- .Title -}}
                     </h2>
