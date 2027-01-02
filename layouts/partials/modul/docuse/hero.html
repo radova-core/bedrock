@@ -1,5 +1,5 @@
-<section id="hero" class="hero relative xs:py-6 sm:py-8 md:py-12" aria-labelledby="hero-title">
-    <div class="grid items-center xs:grid-cols-1 xs:gap-6 md:grid-cols-2 md:gap-8 lg:gap-12">
+<section id="hero" class="hero relative py-lg" aria-labelledby="hero-title">
+    <div class="grid items-center xs:grid-cols-1 gap-lg md:grid-cols-2">
 		<div class="left">
 			{{- with .Params.heros.feat -}}
 				{{- $page := $ -}}
@@ -19,13 +19,13 @@
 				</div>
 			{{- end -}}
 		</div>
-		<div class="right xs:pl-0 md:pl-8 lg:pl-8">
+		<div class="right gap-md xs:pl-0 md:pl-8 lg:pl-8">
 			
-			<h1 id="hero-title" class="text-hero my-6 fw-600 xs:my-4 md:my-6">
+			<h1 id="hero-title" class="text-hero m-0 fw-600">
 				{{- with .Params.heros.lead_bold -}}<div class="fw-400 lead-bold">{{ . }}</div>{{- end -}}
 				{{- with .Params.heros.lead_base -}}<div class="fw-400 lead-base">{{ . }}</div>{{- end -}}
 			</h1>
-			{{- with .Params.heros.desc -}}<p class="desc xs:text-md xs:mb-6 md:text-lg md:mb-8">{{ . }}</p>{{- end -}}
+			{{- with .Params.heros.desc -}}<p class="desc m-0 xs:text-md md:text-lg">{{ . }}</p>{{- end -}}
 		</div>
     </div>
 </section>

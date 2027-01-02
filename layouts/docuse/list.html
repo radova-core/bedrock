@@ -21,9 +21,9 @@
                     {{- partial "modul/docuse/pane.html" . -}}
 
                     <article class="doc-article">
-                        <h1 class="fw-700 xs:text-2xl xs:mb-3 md:text-3xl">{{ .Title }}</h1>
+                        <h1 class="fw-700 xs:text-2xl mb-xs md:text-3xl">{{ .Title }}</h1>
                         {{- with .Description -}}
-                            <p class="desc xs:text-sm xs:mb-6 md:text-md">{{ . }}</p>
+                            <p class="desc xs:text-sm mb-md md:text-md">{{ . }}</p>
                         {{- end -}}
                         <div class="prose">
                             {{ .Content }}

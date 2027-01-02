@@ -11,6 +11,10 @@
 
     .prose {
         min-width: 0;
+
+        > :first-child {
+            margin-top: 0;
+        }
     }
 
     // Headings
@@ -22,8 +26,19 @@
     .prose h6 {
         color: var(--text-primary-900);
         line-height: 1.25;
-        margin-top: 2rem;
-        margin-bottom: 0.75rem;
+        margin-bottom: var(--gr-sm);
+    }
+
+    .prose h1,
+    .prose h2 {
+        margin-top: var(--gr-lg);
+    }
+
+    .prose h3,
+    .prose h4,
+    .prose h5,
+    .prose h6 {
+        margin-top: var(--gr-md);
     }
 
     .prose h1 {
@@ -52,7 +67,7 @@
     // Paragraf & Link
     .prose p {
         color: var(--text-primary-900);
-        margin-bottom: 1.1rem;
+        margin-bottom: var(--gr-sm);
     }
 
     .prose a {
@@ -68,23 +83,23 @@
     // List
     .prose ul,
     .prose ol {
-        margin-bottom: 1.1rem;
+        margin-bottom: var(--gr-md);
         padding-inline-start: 1.5rem;
     }
 
     .prose ul li {
         list-style: disc;
-        margin-bottom: 0.4rem;
+        margin-bottom: var(--gr-2xs);
     }
 
     .prose ol li {
         list-style: decimal;
-        margin-bottom: 0.4rem;
+        margin-bottom: var(--gr-2xs);
     }
 
     // Blockquote
     .prose blockquote {
-        margin-block: 1.25rem;
+        margin-block: var(--gr-md);
         padding: 0.85rem 1rem;
         background: var(--surface-800);
         border-left: 3px solid var(--red-600);
@@ -107,7 +122,7 @@
     .prose pre {
         overflow-x: auto;
         max-width: 100%;
-        margin-block: 1.25rem;
+        margin-block: var(--gr-md);
         padding: 1rem;
         background: var(--surface-800);
         border: 1px solid var(--border-line);
@@ -128,7 +143,7 @@
         max-width: 100%;
         width: 100%;
         border-collapse: collapse;
-        margin-block: 1.5rem;
+        margin-block: var(--gr-md);
         border: 1px solid var(--border-line);
     }
 
@@ -161,7 +176,7 @@
     .prose hr {
         border: 0;
         border-top: 1px solid var(--border-line);
-        margin-block: 2rem;
+        margin-block: var(--gr-lg);
     }
 
     // Foto & Figure
@@ -169,14 +184,14 @@
         display: block;
         max-width: 100%;
         height: auto;
-        margin-block: 1.25rem;
+        margin-block: var(--gr-md);
         background: var(--surface-800);
         border: 1px solid var(--border-line);
     }
 
     .prose figure {
         overflow: hidden;
-        margin-block: 1.5rem;
+        margin-block: var(--gr-md);
         background: var(--surface-800);
         border: 1px solid var(--border-line);
 
