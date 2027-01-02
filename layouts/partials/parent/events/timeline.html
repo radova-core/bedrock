@@ -1,11 +1,9 @@
 {{- $nowMonth := now.Format "2006-01" -}}
-{{- /* PREVIEW SEMENTARA: tampilkan semua event. Hapus baris ini & "or $previewAll" di bawah setelah preview */ -}}
-{{- $previewAll := true -}}
 {{- $events := where site.RegularPages "Section" "in" (slice "bootup" "worker") -}}
 {{- $monthEvents := slice -}}
 
 {{- range $events -}}
-  {{- if or $previewAll (eq (.Date.Format "2006-01") $nowMonth) -}}
+  {{- if eq (.Date.Format "2006-01") $nowMonth -}}
     {{- $monthEvents = $monthEvents | append . -}}
   {{- end -}}
 {{- end -}}
