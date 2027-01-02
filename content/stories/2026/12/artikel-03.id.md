@@ -19,34 +19,60 @@ description: "Panduan praktis untuk mengenal dan menggunakan Luciole sebagai fil
 ---
 # Mengenal Luciole di Radova OS: Pengalaman Mengelola File yang Rapi dan Nyaman
 
-Saat sehari-hari bekerja di **Radova OS**, urusan mengatur file dan folder sering kali jadi hal yang sepele tapi cukup berpengaruh ke kenyamanan. Karena itulah saya mencoba **Luciole** sebagai file manager harian saya di Radova OS. Kesan pertama yang langsung terasa adalah tampilannya yang bersih, modern, dan menyatu dengan baik di lingkungan desktop Radova OS.
+Dalam penggunaan sehari-hari, mengelola file dan folder menjadi salah satu aktivitas yang cukup sering saya lakukan. Mulai dari mencari dokumen, menyimpan hasil pekerjaan, hingga mengatur berbagai file agar tidak berantakan. Karena itu, keberadaan *file manager* yang nyaman digunakan tentu menjadi hal penting.
 
-## 1. Tampilan Awal dan Navigasi yang Jelas
+Di **Radova OS**, saya mencoba menggunakan **Luciole** sebagai *file manager* untuk kebutuhan sehari-hari. Kesan pertama yang saya dapatkan cukup positif. Tampilannya terlihat bersih, modern, dan memiliki susunan menu yang mudah dipahami. Beberapa fitur yang tersedia juga membantu saya mengelola file tanpa harus melalui banyak langkah.
+
+## 1. Tampilan Awal dan Navigasi yang Mudah Dipahami
 
 ![Tampilan Awal Luciole](luciole-01.png)
 
-Begitu saya membuka Luciole di Radova OS, semua yang saya butuhkan langsung tertata rapi. Di sisi kiri ada panel **Places** untuk akses cepat ke folder *Home*, *Recent*, *Desktop*, *Documents*, *Downloads*, *Pictures*, *Videos*, sampai *Trash*. Di bawahnya juga tersedia daftar **Drives** dan koneksi **Remote** (*Network*).
+Saat pertama kali membuka Luciole, saya langsung disambut dengan tampilan yang cukup sederhana dan tertata. Pada bagian kiri terdapat panel **Places** yang menyediakan akses cepat ke beberapa lokasi, seperti *Home*, *Recent*, *Desktop*, *Documents*, *Downloads*, *Pictures*, *Videos*, dan *Trash*.
 
-Di bagian tengah, daftar folder tampil dalam mode *list* lengkap dengan informasi *Name*, *Type*, *Size*, dan *Modified*. Sementara itu, di sisi kanan ada panel **Preview** yang praktis untuk melihat detail item yang saya pilih tanpa harus langsung membukanya.
+Selain itu, tersedia juga bagian **Drives** untuk melihat media penyimpanan serta **Remote** untuk mengakses lokasi jaringan.
+
+Pada bagian tengah, file dan folder ditampilkan dalam bentuk daftar yang dilengkapi informasi seperti *Name*, *Type*, *Size*, dan *Modified*. Sementara itu, di bagian kanan terdapat panel **Preview** yang memungkinkan saya melihat informasi atau pratinjau item yang dipilih tanpa harus langsung membukanya.
+
+Susunan seperti ini membuat navigasi terasa lebih praktis karena berbagai informasi penting bisa diakses dalam satu jendela.
 
 ## 2. Membuat Folder Baru dengan Cepat
 
 ![Membuat Folder Baru di Luciole](luciole-02.png)
 
-Ketika saya perlu merapikan file ke dalam wadah baru, saya tinggal menekan ikon **New Folder** di bar atas. Setelah itu, muncul jendela dialog *New Folder* tepat di tengah layar dengan lokasi direktori yang jelas (misalnya `/home/user`). Saya hanya perlu mengetik nama folder yang diinginkan, lalu menekan tombol **Create**. Prosesnya singkat dan tidak membingungkan.
+Ketika ingin mengelompokkan file agar lebih rapi, saya bisa membuat folder baru langsung melalui Luciole. Caranya cukup mudah, yaitu dengan menekan ikon **New Folder** pada bagian atas jendela.
 
-## 3. Mengurutkan dan Mengelompokkan File Sesuai Kebutuhan
+Setelah itu, akan muncul dialog *New Folder* yang menampilkan lokasi direktori tempat folder akan dibuat. Saya hanya perlu memasukkan nama folder yang diinginkan, kemudian menekan tombol **Create**.
+
+Prosesnya terasa sederhana dan tidak membutuhkan banyak langkah. Fitur ini cukup membantu ketika saya ingin memisahkan dokumen berdasarkan jenis pekerjaan atau kebutuhan tertentu.
+
+## 3. Mengatur Urutan dan Pengelompokan File
 
 ![Menu Pengurutan di Luciole](luciole-03.png)
 
-Salah satu hal yang saya suka dari Luciole adalah fleksibilitasnya saat mengurutkan file. Dengan menekan ikon *sort* (panah atas-bawah) di bar atas, saya bisa mengatur urutan berdasarkan banyak kriteria: *Name*, *Type*, *Size*, *Modified*, *Accessed*, *Created*, *Owner*, *Group*, *Permissions*, *Location*, hingga *Items*.
+Salah satu fitur yang cukup menarik perhatian saya adalah pengaturan urutan file. Melalui ikon *sort* yang ditandai dengan panah atas dan bawah pada bagian atas jendela, saya bisa menentukan bagaimana file dan folder ditampilkan.
 
-Selain itu, saya juga bisa memilih urutan *Ascending* atau *Descending*, mengaktifkan opsi **Folders First** agar folder selalu berada di paling atas, dan menggunakan fitur **Group By** (*None*, *Type*, atau *Date Modified*) supaya pencarian file jadi jauh lebih terstruktur.
+Tersedia beberapa pilihan pengurutan, mulai dari *Name*, *Type*, *Size*, *Modified*, *Accessed*, *Created*, *Owner*, *Group*, *Permissions*, *Location*, hingga *Items*.
 
-## 4. Berpindah ke Tampilan Grid
+Saya juga bisa memilih urutan *Ascending* atau *Descending* sesuai kebutuhan. Selain itu, terdapat opsi **Folders First** untuk menampilkan folder terlebih dahulu sebelum file.
+
+Jika ingin tampilan yang lebih terorganisir, Luciole juga menyediakan fitur **Group By** dengan pilihan *None*, *Type*, dan *Date Modified*. Dengan fitur ini, file dapat dikelompokkan berdasarkan jenis maupun waktu perubahan terakhir.
+
+Bagi saya, pilihan pengaturan tersebut cukup membantu, terutama ketika harus berhadapan dengan banyak file dalam satu direktori.
+
+## 4. Beralih ke Tampilan Grid
 
 ![Tampilan Grid di Luciole](luciole-04.png)
 
-Kalau saya sedang ingin melihat isi folder dengan nuansa yang lebih visual, saya tinggal mengklik ikon **Grid** di sebelah kanan ikon pengurutan. Seketika, tampilan daftar berubah menjadi ikon-ikon folder besar yang tersusun rapi secara horizontal. Perpindahan tampilannya terasa mulus dan tetap mempertahankan ruang kerja yang lega.
+Selain tampilan daftar atau *list*, Luciole juga menyediakan mode **Grid**. Untuk menggunakannya, saya cukup menekan ikon *Grid* yang berada di sebelah ikon pengurutan.
 
-Secara keseluruhan, Luciole memberi saya pengalaman mengelola file di **Radova OS** yang ringan sekaligus intuitif. Mulai dari navigasi folder, pembuatan direktori baru, pengaturan urutan, sampai ganti mode tampilan, semuanya bisa dilakukan hanya dalam beberapa klik.
+Setelah dipilih, tampilan file dan folder akan berubah menjadi kumpulan ikon yang tersusun secara horizontal. Mode ini memberikan pengalaman yang lebih visual karena saya bisa mengenali folder melalui ikon tanpa harus terlalu bergantung pada daftar nama.
+
+Saya pribadi merasa mode *Grid* cocok digunakan ketika sedang menjelajahi folder yang berisi banyak gambar atau file dengan nama yang cukup mirip. Sementara itu, mode *List* tetap terasa lebih nyaman ketika membutuhkan informasi detail seperti ukuran dan tanggal perubahan file.
+
+## Pengalaman Menggunakan Luciole di Radova OS
+
+Secara keseluruhan, Luciole memberikan pengalaman pengelolaan file yang cukup nyaman di **Radova OS**. Mulai dari navigasi folder, membuat direktori baru, mengatur urutan file, hingga berpindah antara tampilan *List* dan *Grid*, semuanya dapat dilakukan melalui antarmuka yang sederhana.
+
+Hal yang paling saya sukai adalah bagaimana berbagai fitur tersebut disusun dalam satu jendela tanpa membuat tampilannya terasa penuh. Saya bisa mengatur file sesuai kebutuhan dengan lebih mudah, baik ketika bekerja dengan dokumen maupun sekadar merapikan isi direktori.
+
+Bagi saya, *file manager* bukan hanya tentang memindahkan atau menyimpan file, tetapi juga tentang bagaimana sebuah aplikasi bisa membuat aktivitas sehari-hari terasa lebih teratur. Dan melalui Luciole, kebutuhan tersebut bisa terpenuhi dengan pengalaman yang sederhana dan menyenangkan.
