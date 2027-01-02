@@ -1,16 +1,54 @@
     .side-story {
-        .side-card { border-bottom: 1px solid var(--border-line); }
-        .side-card:last-child { border-bottom: 0; }
+        gap: var(--gr-md);
+
+        .side-card {
+            border-bottom: 1px solid var(--border-line);
+        }
+        .side-card:last-child {
+            border-bottom: 0;
+        }
   
-        .media { overflow: hidden; }
-        .media img { aspect-ratio: 16 / 9; object-fit: cover; }
+        .media {
+            overflow: hidden;
+        }
+        .media img {
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
   
-        .cat { color: var(--red-600); }
-        .meta, .desc { color: var(--text-primary-400); }
+        .cat {
+            color: var(--red-600);
+        }
+        .meta, .desc {
+            color: var(--text-primary-400);
+        }
   
         h2 a {
             color: var(--text-primary-900);
-            &:hover { color: var(--red-600); }
+            &:hover {
+                color: var(--red-600);
+            }
+        }
+
+        .side-card {
+            padding-bottom: var(--gr-md);
+        }
+
+        .media {
+            margin-bottom: var(--gr-sm);
+        }
+
+        .meta {
+            gap: var(--gr-2xs);
+            margin-bottom: var(--gr-sm);
+        }
+
+        h2 {
+            margin-bottom: var(--gr-xs);
+        }
+
+        .more {
+            margin-bottom: var(--gr-xl);
         }
 
         .action {

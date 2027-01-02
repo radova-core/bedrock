@@ -1,7 +1,7 @@
 {{- $featured := first 2 (after 4 (where site.RegularPages "Section" "update").ByDate.Reverse) -}}
 {{- $status := true -}}
 
-<aside class="side-story grid xs:grid-cols-1 xs:gap-6 sm:grid-cols-2 md:grid-cols-1" aria-label="Featured coverage">                                                                                                                                                                                                                         
+<aside class="side-story grid xs:grid-cols-1 sm:grid-cols-2 md:grid-cols-1" aria-label="Featured coverage">                                                                                                                                                                                                                         
 
     {{- range $featured -}}                                                                                                                                    
         {{- $story := . -}}                                                                                                                                    
@@ -13,14 +13,14 @@
     {{- end -}}   
 
                                                                                                                                      
-            <article class="side-card xs:pb-4 lg:pb-6">                                                                                                                    
-                <a class="media md:block xs:hidden md:mb-3" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"> 
+            <article class="side-card">                                                                                                                    
+                <a class="media md:block xs:hidden" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"> 
                     {{- if $status -}}                                                       
                     <img class="block w-full round-xs" src="{{- $cover -}}" alt="{{- .Title -}}" loading="lazy" decoding="async">   
                         {{- $status = false -}}
                     {{- end -}}                                   
                 </a>                                                                                                                                               
-                <p class="meta flex flex-wrap items-center xs:gap-1 xs:text-xss xs:mb-4">                                                                  
+                <p class="meta flex flex-wrap items-center xs:text-xss">                                                                  
                     <span class="cat uppercase fw-700">{{ .Params.terms | default "Article" }}</span>                                                              
                     {{- with .Params.owner -}}                                                                                                                     
                         <span aria-hidden="true">·</span>                                                                                                          
@@ -29,7 +29,7 @@
                     <span aria-hidden="true">·</span>                                                                                                              
                     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>                                                       
                 </p>                                                                                                                                               
-                <h2 class="fw-700 xs:text-sm xs:mb-4 md:text-md lg:text-xl">                                                                                                             
+                <h2 class="fw-700 xs:text-sm md:text-md lg:text-xl">                                                                                                             
                     <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                                 
                 </h2>                                                                                                                                              
                 {{- with .Description -}}                                                                                                                          
@@ -38,7 +38,7 @@
             </article>                                                                                                                                             
         {{- end -}} 
         
-        <li class="flex mb-12">
+        <li class="more flex">
             <div class="action cta inline-flex items-center text-md fw-600 xs:gap-1" href="/download/desktop">
             Read More <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
             </div>

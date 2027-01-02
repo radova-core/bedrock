@@ -27,7 +27,7 @@
                         {{ $class = "active" }}
                         {{ $label = "Ready" }}
                     {{ end }}
-                    <p class="chip inline-flex items-center round-all fw-500 m-0 xs:text-xss sm:text-xs {{ $class }}">{{- $label -}}</p>
+                    <p class="chip inline-flex items-center round-all fw-500 m-0 xs:gap-2 xs:py-1 xs:px-3 xs:text-xss sm:text-xs {{ $class }}">{{- $label -}}</p>
                 </div>
                 <div class="desc">
                     {{- with .desc -}}<p class="xs:text-sm md:text-md">{{ . }}</p>{{- end -}}

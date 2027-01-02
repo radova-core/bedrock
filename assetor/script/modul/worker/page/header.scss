@@ -1,5 +1,27 @@
 .ev-header {
     border-bottom: 1px solid var(--border-line);
+    padding-bottom: var(--gr-lg);
+
+    .ev-top {
+        gap: var(--gr-sm);
+        margin-bottom: var(--gr-md);
+    }
+
+    .ev-tags {
+        gap: var(--gr-xs);
+    }
+
+    .ev-facts {
+        gap: var(--gr-sm);
+    }
+
+    .fact-label {
+        margin-bottom: var(--gr-2xs);
+    }
+
+    .loc-popup {
+        margin-top: var(--gr-xs);
+    }
 
     .back-link {
         color: var(--text-primary-900);
@@ -29,12 +51,14 @@
 
     .ev-title {
         line-height: 1.15;
+        margin-bottom: var(--gr-sm);
     }
 
     .ev-lead {
         color: var(--text-primary-400);
         max-width: 68ch;
         line-height: 1.6;
+        margin-bottom: var(--gr-md);
     }
 
     .loc-btn {
@@ -64,20 +88,26 @@
 
         .popover-kicker {
             color: var(--red-600);
+            margin-bottom: var(--gr-2xs);
             letter-spacing: 0.06em;
         }
 
         .popover-title {
             color: var(--text-primary-900);
+            margin-bottom: var(--gr-2xs);
         }
 
         .popover-addr {
             color: var(--text-primary-400);
             line-height: 1.5;
+            margin-bottom: var(--gr-xs);
         }
 
         .popover-entry {
             border-top: 1px solid var(--border-line);
+            gap: var(--gr-xs);
+            margin-top: var(--gr-xs);
+            padding-top: var(--gr-xs);
         }
 
         .popover-link {

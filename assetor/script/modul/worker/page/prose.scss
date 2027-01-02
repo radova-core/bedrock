@@ -2,6 +2,22 @@
     min-width: 0;
     line-height: 1.7;
 
+    .prose-block {
+        padding-block: var(--gr-lg);
+
+        &:first-child {
+            padding-top: 0;
+        }
+
+        &:last-child {
+            padding-bottom: 0;
+        }
+
+        > :first-child {
+            margin-top: 0;
+        }
+    }
+
     .prose-block + .prose-block {
         border-top: 1px solid var(--border-line);
     }
@@ -9,34 +25,37 @@
     h1,
     h2,
     h3 {
-        margin-bottom: 0.75rem;
+        margin-bottom: var(--gr-sm);
     }
 
-    h2,
+    h2 {
+        margin-top: var(--gr-lg);
+    }
+
     h3 {
-        margin-top: 1.5rem;
+        margin-top: var(--gr-md);
     }
 
     p {
-        margin-bottom: 1rem;
+        margin-bottom: var(--gr-sm);
     }
 
     ul,
     ol {
-        margin-bottom: 1rem;
+        margin-bottom: var(--gr-md);
         padding-inline-start: 1.25rem;
     }
 
     ul li {
         list-style: disc;
         color: var(--text-primary-400);
-        margin-bottom: 0.35rem;
+        margin-bottom: var(--gr-2xs);
     }
 
     table {
         width: 100%;
         border-collapse: collapse;
-        margin-bottom: 1.25rem;
+        margin-bottom: var(--gr-md);
     }
 
     th,
@@ -56,7 +75,20 @@
     }
 
     .req-list {
+        gap: var(--gr-sm);
         padding-inline-start: 0;
+    }
+
+    .host-list {
+        gap: var(--gr-sm);
+
+        .fact-label {
+            margin-bottom: var(--gr-2xs);
+        }
+
+        .fact-sub {
+            margin-top: var(--gr-2xs);
+        }
     }
 
     .req-item {

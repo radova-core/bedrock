@@ -5,19 +5,19 @@
 {{- $isOpen := eq ($enroll.stat | default false) true -}}
 
 <aside class="ev-action flex flex-col round-lg shadow-md xs:col-span-1 xs:p-6 lg:col-span-4 lg:sticky" aria-label="Registration">
-    <div class="ticket-tier flex items-center justify-between round-md xs:gap-3 xs:p-4 xs:mb-4">
+    <div class="ticket-tier flex items-center justify-between round-md xs:gap-3 xs:p-4">
         <span class="fw-700 xs:text-sm">{{ $detail.label | default $kindLabel }}</span>
         <span class="fw-900 xs:text-lg">
             {{- with $enroll.price -}}Rp{{ lang.FormatNumber 0 . }}{{- else -}}Free{{- end -}}
         </span>
     </div>
 
-    <p class="action-eyebrow ff-mono uppercase fw-700 xs:text-xss xs:mb-1">
+    <p class="action-eyebrow ff-mono uppercase fw-700 xs:text-xss">
         {{- if $isOpen -}}Registration Open{{- else -}}Registration Closed{{- end -}}
     </p>
 
     {{- with $detail.start -}}
-        <p class="action-when fw-700 xs:text-sm xs:mb-4">
+        <p class="action-when fw-700 xs:text-sm">
             {{- (time .).Format "02 Jan 2006 · 15:04" -}}
             {{- with $detail.close -}}–{{- (time .).Format "15:04" -}}{{- end }} WIB
         </p>
@@ -34,7 +34,7 @@
         </span>
     {{- end -}}
 
-    <p class="action-note text-ac xs:text-xs xs:mt-4">
+    <p class="action-note text-ac xs:text-xs">
         {{- with $owners.name -}}Hosted by {{ . }}{{- end -}}
         {{- with $detail.venue.name }} · {{ . }}{{- end -}}
         {{- with $detail.seats }} · {{ . }} seats{{- end -}}
