@@ -12,7 +12,7 @@
     {{- with $require -}}
         <section class="prose-block" aria-labelledby="prereq-heading">
             <h2 id="prereq-heading" class="fw-900 xs:text-xl">Prerequisites</h2>
-            <ul class="req-list grid xs:grid-cols-1 sm:grid-cols-2">
+            <ul class="req-list grid xs:grid-cols-1 sm:grid-cols-2 gap-sm">
                 {{- range . -}}
                     {{- $name := . -}}
                     {{- $icon := "ph-check-circle" -}}
@@ -32,19 +32,19 @@
     {{- if or $owners $mentor -}}
         <section class="prose-block" aria-labelledby="host-heading">
             <h2 id="host-heading" class="fw-900 xs:text-xl">Organizer &amp; Mentor</h2>
-            <dl class="host-list grid xs:grid-cols-1 sm:grid-cols-2">
+            <dl class="grid xs:grid-cols-1 sm:grid-cols-2 gap-sm">
                 {{- with $owners -}}
                     <div class="fact-card round-md xs:p-4">
-                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Organizer</dt>
+                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Organizer</dt>
                         <dd class="fact-value fw-700 xs:text-md">{{ .name }}</dd>
-                        {{- with .desc -}}<dd class="fact-sub xs:text-xs">{{ . }}</dd>{{- end -}}
+                        {{- with .desc -}}<dd class="fact-sub xs:text-xs mt-2xs">{{ . }}</dd>{{- end -}}
                     </div>
                 {{- end -}}
                 {{- with $mentor -}}
                     <div class="fact-card round-md xs:p-4">
-                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Mentor</dt>
+                        <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Mentor</dt>
                         <dd class="fact-value fw-700 xs:text-md">{{ .name }}</dd>
-                        {{- with .role -}}<dd class="fact-sub xs:text-xs">{{ . }}</dd>{{- end -}}
+                        {{- with .role -}}<dd class="fact-sub xs:text-xs mt-2xs">{{ . }}</dd>{{- end -}}
                     </div>
                 {{- end -}}
             </dl>

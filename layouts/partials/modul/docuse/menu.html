@@ -1,4 +1,4 @@
-<div class="side-tabs flex items-center justify-between xs:gap-4 xs:mb-4" role="tablist" aria-label="Sidebar switch">
+<div class="side-tabs flex items-center justify-between gap-sm mb-sm" role="tablist" aria-label="Sidebar switch">
     <button type="button" class="side-tab fw-600 xs:py-2 xs:text-xs md:text-sm" role="tab" data-side-tab="panel-manual" aria-selected="true" aria-controls="panel-manual" >
         Manual
     </button>
@@ -22,8 +22,8 @@
         {{- if $manuals -}}
             {{- range $manuals.ByParam "sorts" -}}
                 <li>
-                    <a class="row-link flex items-center justify-between xs:gap-3 xs:py-3" href="{{ .RelPermalink }}">
-                        <span class="flex items-center xs:gap-3">
+                    <a class="row-link flex items-center justify-between gap-xs py-sm" href="{{ .RelPermalink }}">
+                        <span class="flex items-center gap-xs">
                             <span class="glyph ff-mono uppercase fw-700 xs:text-lg">{{ .Params.sorts }}</span>
                             <span class="xs:text-sm">{{ .LinkTitle }}</span>
                         </span>

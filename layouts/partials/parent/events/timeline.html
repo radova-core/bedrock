@@ -17,8 +17,8 @@
 
 <section class="timeline" aria-label="Monthly events timeline" data-per-page="{{- $perPage -}}" data-page="1">
 
-	<div class="header">
-		<h2 class="title">Schedule | {{ now.Format "January 2006" -}}</h2>
+	<div class="header mb-lg">
+		<h2 class="title mb-xs">Schedule | {{ now.Format "January 2006" -}}</h2>
 		<p class="subtitle m-0">Bootcamp and Workshop sessions scheduled for the current month.</p>
 	</div>
 
@@ -41,7 +41,7 @@
 				{{- $isOpen = eq .stat true -}}
 			{{- end -}}
 
-			<li class="item grid items-start relative" data-kind="{{- $kind -}}" data-page="{{- $pageNum -}}" {{- if ne $pageNum 1 -}}hidden{{- end -}}>
+			<li class="item grid items-start relative gap-sm mb-md md:gap-md" data-kind="{{- $kind -}}" data-page="{{- $pageNum -}}" {{- if ne $pageNum 1 -}}hidden{{- end -}}>
 				<div class="axis relative flex items-center xs:justify-start xs:gap-3 xs:pt-0 md:justify-between md:gap-2 md:pt-2">
 					<time class="date ff-mono fw-600 flex items-center round-md xs:gap-2 xs:mt-0 xs:py-1 xs:px-3 sm:px-4 md:block md:round-null" datetime="{{- $event.Date.Format "2006-01-02" -}}">
 						<div class="top fw-900 xs:text-lg md:text-2xl">{{- $dates -}}</div>
@@ -55,30 +55,30 @@
 					{{- end -}}
 					</span>
 				</div>
-				<article class="card round-md xs:p-4 sm:p-6 xl:p-8">
-					<div class="meta flex flex-wrap items-center">
+				<article class="card round-md mb-xs xs:p-4 sm:p-6 md:mb-lg md:ml-md xl:p-8">
+					<div class="meta flex flex-wrap items-center gap-xs mb-sm">
 						{{- with $enroll -}}
 							<span class="status round-all ff-mono fw-600 uppercase xs:py-1 xs:px-3 xs:text-xss md:py-2 md:px-4" data-open="{{- $isOpen -}}">
 							{{- if $isOpen -}}Registration Open{{- else -}}Registration Closed{{- end -}}
 							</span>
 						{{- end -}}
-						<div class="tags flex flex-wrap items-center">
+						<div class="tags flex flex-wrap items-center gap-xs">
 							<span class="badge round-all ff-mono fw-600 uppercase xs:py-1 xs:px-3 xs:text-xss md:py-2 md:px-4">{{- $label -}}</span>
 						</div>
 						
 					</div>
-					<h3 class="card-title m-0">
+					<h3 class="card-title m-0 py-xs mb-xs">
 						<a class="xs:text-lg md:text-xl" href="{{- $event.RelPermalink -}}">{{- $event.Title -}}</a>
 					</h3>
 					{{- with (or $event.Description $event.Summary) -}}
-					<p class="desc m-0 xs:text-sm md:text-md">{{- . | plainify | truncate 160 -}}</p>
+					<p class="desc m-0 pb-sm mb-sm xs:text-sm md:text-md">{{- . | plainify | truncate 160 -}}</p>
 					{{- end -}}
 
 					{{- with $detail -}}
-					<dl class="specs grid m-0 xs:grid-cols-2 lg:grid-cols-3">
+					<dl class="specs grid m-0 gap-sm py-sm mb-sm xs:grid-cols-2 lg:grid-cols-3">
 						{{- with .start -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-clock text-md mr-1" aria-hidden="true"></i> Schedule</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-clock text-md mr-1" aria-hidden="true"></i> Schedule</dt>
 							<dd class="value fw-600 capitalize">
 								{{- (time .).Format "15:04" -}}
 								{{- with $detail.close -}} – {{- (time .).Format "15:04" -}}{{- end -}} WIB
@@ -88,7 +88,7 @@
 
 						{{- with .seats -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-user-check text-md mr-1" aria-hidden="true"></i> Capacity</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-user-check text-md mr-1" aria-hidden="true"></i> Capacity</dt>
 							<dd class="value fw-600 capitalize">
 								<span>{{- . -}} participants</span>
 							</dd>
@@ -97,38 +97,38 @@
 
 						{{- with .venue -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-buildings text-md mr-1" aria-hidden="true"></i> Venue</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-buildings text-md mr-1" aria-hidden="true"></i> Venue</dt>
 							<dd class="value fw-600 capitalize">{{- .name -}}</dd>
 						</div>
 						{{- end -}}
 
 						{{- with .label -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-bookmarks text-md mr-1" aria-hidden="true"></i> Type</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-bookmarks text-md mr-1" aria-hidden="true"></i> Type</dt>
 							<dd class="value fw-600 capitalize">{{- . -}}</dd>
 						</div>
 						{{- end -}}
 
 						{{- with .level -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-chart-line-up text-md mr-1" aria-hidden="true"></i> Level</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-chart-line-up text-md mr-1" aria-hidden="true"></i> Level</dt>
 							<dd class="value fw-600 capitalize">{{- . -}}</dd>
 						</div>
 						{{- end -}}
 
 						{{- with .certs -}}
 						<div class="spec">
-							<dt class="label uppercase flex items-center"><i class="ph ph-seal-check text-md mr-1" aria-hidden="true"></i> Certificate</dt>
+							<dt class="label uppercase flex items-center mb-xs"><i class="ph ph-seal-check text-md mr-1" aria-hidden="true"></i> Certificate</dt>
 							<dd class="value fw-600 capitalize">{{- . -}}</dd>
 						</div>
 						{{- end -}}
 					</dl>
 					{{- end -}}
 
-					<dl class="users grid xs:grid-cols-1 sm:grid-cols-2">
+					<dl class="users grid gap-md pt-sm pb-md mb-sm xs:grid-cols-1 sm:grid-cols-2">
 					{{- with $owners -}}
-						<div class="role flex flex-col">
-							<dt class="label flex items-center ff-mono uppercase xs:text-xss">Powered</dt>
+						<div class="role flex flex-col gap-2xs">
+							<dt class="label flex items-center ff-mono uppercase mb-xs xs:text-xss">Powered</dt>
 							<dd class="value fw-600 capitalize xs:text-sm">{{- .name -}}</dd>
 							{{- with .desc -}}
 								<dd class="notes xs:text-xs">{{- . -}}</dd>
@@ -137,8 +137,8 @@
 					{{- end -}}
 
 					{{- with $mentor -}}
-						<div class="role flex flex-col">
-							<dt class="label flex items-center ff-mono uppercase xs:text-xss">Speaker</dt>
+						<div class="role flex flex-col gap-2xs">
+							<dt class="label flex items-center ff-mono uppercase mb-xs xs:text-xss">Speaker</dt>
 							<dd class="value fw-600 capitalize xs:text-sm">{{- .name -}}</dd>
 							{{- with .role -}}
 								<dd class="notes xs:text-xs">{{- . -}}</dd>
@@ -212,7 +212,7 @@
 						}}
 						{{- $icsDataURI := printf "data:text/calendar;charset=utf-8,%s" ($icsContent | urlquery) -}}
 
-						<div class="cals flex flex-wrap items-center" aria-label="Add event to calendar">
+						<div class="cals flex flex-wrap items-center gap-xs mb-sm" aria-label="Add event to calendar">
 								<span class="label flex items-center ff-mono uppercase xs:w-full xs:text-xss sm:w-auto"><i class="ph ph-calendar-plus xs:text-md xs:mr-1" aria-hidden="true">
 									</i> Add to Calendar:
 								</span>
@@ -228,14 +228,14 @@
 						</div>
 					{{- end -}}
 
-					<div class="footer flex xs:flex-col xs:items-start sm:flex-row sm:items-center sm:justify-between">
+					<div class="footer flex gap-sm pt-sm xs:flex-col xs:items-start sm:flex-row sm:items-center sm:justify-between">
 						{{- with $enroll.price -}}
 							<span class="price fw-600">{{- lang.FormatCurrency 2 "USD" . -}}</span>
 						{{- else -}}
 							<span class="price fw-600">Free</span>
 						{{- end -}}
 
-						<div class="actions xs:grid xs:grid-cols-2 xs:w-full sm:flex sm:flex-wrap sm:items-center sm:w-auto">
+						<div class="actions gap-xs xs:grid xs:grid-cols-2 xs:w-full sm:flex sm:flex-wrap sm:items-center sm:w-auto">
 							{{- with $enroll.link -}}
 								<a class="btn btn-primary text-ac" target="_blank" href="{{- . -}}">Register</a>
 							{{- end -}}
@@ -247,7 +247,7 @@
 			{{- end -}}
 		</ol>
     	{{- if gt $totalPages 1 -}}
-			<nav class="paged flex flex-wrap items-center justify-between" aria-label="Timeline pagination" data-total-pages="{{- $totalPages -}}">
+			<nav class="paged flex flex-wrap items-center justify-between gap-xs mt-lg pt-md" aria-label="Timeline pagination" data-total-pages="{{- $totalPages -}}">
 				<button type="button" class="page-link flex items-center justify-center round-md xs:px-2 xs:text-xs sm:px-3" data-page-prev disabled>Previous</button>
 				<ul class="page-list flex flex-wrap items-center m-0 p-0 xs:gap-1 sm:gap-2">
 				{{- range $p := seq 1 $totalPages -}}

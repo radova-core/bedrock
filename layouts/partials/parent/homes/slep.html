@@ -4,7 +4,7 @@
     {{- $count := len $items -}}
     {{- $lastIdx := sub $count 1 -}}
 
-    <section class="raileds" aria-labelledby="rail-heading">
+    <section class="raileds py-xl" aria-labelledby="rail-heading">
         <div class="wrap">
             {{- if gt $count 0 -}}
                 {{- range $i, $item := $items -}}
@@ -13,7 +13,7 @@
                         <hr class="rule-muted xs:hidden">
 
                         <div class="title xs:hidden md:block md:col-span-3 md:pt-1 xl:col-span-2">
-                            <h3 class="fw-500 xs:text-lg md:text-xl">{{ $item.name }}</h3>
+                            <h3 class="fw-500 mb-3xs xs:text-lg md:text-xl">{{ $item.name }}</h3>
                             <p>Chapter</p>
                         </div>
 
@@ -24,20 +24,20 @@
                                 <i class="ph {{ $icon }} xs:text-xl md:text-2xl" aria-hidden="true"></i>
                             </span>
                             {{- if $hasTrack -}}
-                                <span class="line relative">
+                                <span class="line relative my-xs">
                                     <span class="fill block w-full" style="transform: scaleY(0);"></span>
                                 </span>
                             {{- end -}}
                         </div>
 
-                        <div class="body xs:col-span-10 xs:pt-1 md:col-span-8 xl:col-span-8">
+                        <div class="body pb-xl xs:col-span-10 xs:pt-1 md:col-span-8 xl:col-span-8">
                             <div class="title xs:block xs:mb-3 md:hidden">
-                                <h3 class="fw-500 xs:text-lg">{{ $item.name }}</h3>
+                                <h3 class="fw-500 mb-3xs xs:text-lg">{{ $item.name }}</h3>
                                 <p>Chapter</p>
                             </div>
 
                             {{- with $item.lead -}}
-                                <h4 class="fw-400 xs:text-xl md:text-2xl">{{ . }}</h4>
+                                <h4 class="fw-400 mb-sm xs:text-xl md:text-2xl">{{ . }}</h4>
                             {{- end -}}
 
                             {{- range $item.desc -}}

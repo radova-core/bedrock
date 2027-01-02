@@ -2,8 +2,8 @@
     {{- $related := (where (where site.RegularPages "Section" "update") "Permalink" "ne" $current).ByDate.Reverse | first 3 -}}
 
     {{- if gt (len $related) 0 -}}
-    <section class="st-related xs:mt-8 xs:pt-6 lg:mt-0 lg:pt-0" aria-labelledby="related-heading">
-        <div class="head flex items-center justify-between xs:mb-6">
+    <section class="st-related mt-lg pt-md lg:mt-0 lg:pt-0" aria-labelledby="related-heading">
+        <div class="head flex items-center justify-between mb-md">
             <h2 id="related-heading" class="ff-mono uppercase fw-700 xs:text-xs xs:pb-1">
                 Related Updates
             </h2>
@@ -11,10 +11,10 @@
 
         <ul class="main relative xs:ml-2">
             {{- range $related -}}
-            <li class="flex xs:mb-6">
+            <li class="flex mb-md">
                 <div class="mark absolute round-all"></div>
                 <a class="card block w-full xs:pl-6" href="{{ .RelPermalink }}">
-                    <div class="meta flex flex-wrap items-center justify-between xs:gap-2 xs:mb-2">
+                    <div class="meta flex flex-wrap items-center justify-between gap-xs mb-xs">
                         <time class="dates ff-mono xs:text-xss uppercase fw-600" datetime="{{ .Date.Format "2006-01-02" }}">
                             {{ .Date.Format "02 Jan 2006" }}
                         </time>
@@ -23,7 +23,7 @@
                         </span>
                     </div>
 
-                    <h3 class="title fw-700 xs:text-md xs:mb-2">{{ .Title }}</h3>
+                    <h3 class="title fw-700 xs:text-md mb-xs">{{ .Title }}</h3>
 
                     {{- with .Description -}}
                         <p class="desc xs:text-xs">{{ . | plainify | truncate 110 }}</p>

@@ -4,30 +4,6 @@
 
     .wrap {
         padding-inline: var(--section-gaps);
-        padding-block: var(--gr-xl);
-    }
-
-    .main {
-        gap: var(--gr-md);
-        padding-bottom: var(--gr-md);
-        margin-bottom: var(--gr-lg);
-    }
-
-    .subs {
-        gap: var(--gr-lg);
-
-        .card {
-            padding-top: var(--gr-sm);
-            margin-bottom: var(--gr-sm);
-        }
-
-        .head {
-            gap: var(--gr-xs);
-        }
-    }
-
-    .stat {
-        margin-bottom: var(--gr-sm);
     }
 
     .icon {

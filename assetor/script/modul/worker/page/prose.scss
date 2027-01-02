@@ -75,20 +75,7 @@
     }
 
     .req-list {
-        gap: var(--gr-sm);
         padding-inline-start: 0;
-    }
-
-    .host-list {
-        gap: var(--gr-sm);
-
-        .fact-label {
-            margin-bottom: var(--gr-2xs);
-        }
-
-        .fact-sub {
-            margin-top: var(--gr-2xs);
-        }
     }
 
     .req-item {

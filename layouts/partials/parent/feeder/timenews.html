@@ -11,17 +11,17 @@
             {{- end -}}
         {{- end -}}   
 
-        <article class="lead">               
+        <article class="lead mb-xl">               
                                                                                                               
-            <h1 class="fw-700 xs:text-xl sm:text-2xl lg:text-3xl">                                                                                     
+            <h1 class="fw-700 xs:text-xl sm:text-2xl lg:text-3xl mb-sm">                                                                                     
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                                 
             </h1>
             
             {{- with .Description -}}
-                <p class="desc xs:text-sm md:text-md">{{ . }}</p>                                                                                      
+                <p class="desc xs:text-sm md:text-md mb-sm">{{ . }}</p>                                                                                      
             {{- end -}}                                                                                                                                        
                                                                                                                                                                 
-            <p class="meta flex flex-wrap items-center xs:text-xss sm:text-xs">                                                                   
+            <p class="meta flex flex-wrap items-center gap-2xs mb-lg xs:text-xss sm:text-xs">                                                                   
                 {{- with .Params.owner -}}
                 <span>Author <strong>{{ . }}</strong></span>
                     <span aria-hidden="true">·</span>                                                                                                          
@@ -37,13 +37,13 @@
         </article>                                                                                                                                             
     {{- end -}}                                                                                                                                                
                                                                                                                                                                    
-    <ul class="substrip grid xs:grid-cols-1 sm:grid-cols-2 md:grid-cols-2">                                                                                          
+    <ul class="substrip grid xs:grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-md">                                                                                          
         {{- range first 2 ( after 1 $story ) -}}                                                                                                               
-            <li>                                                                                                                               
-                <span class="tag block ff-mono uppercase fw-600 xs:text-xss">                                                                          
+            <li class="pt-sm">                                                                                                                               
+                <span class="tag block ff-mono uppercase fw-600 xs:text-xss mb-xs">                                                                          
                     {{ .Params.terms | default "Stories" }}{{- with .Params.owner }} · {{ . }}{{- end -}}                                                      
                 </span>                                                                                                                                        
-                <h2 class="fw-700 xs:text-sm md:text-xl">                                                                                                         
+                <h2 class="fw-700 xs:text-sm md:text-xl mb-xs">                                                                                                         
                     <a href="{{ .RelPermalink }}">{{ .Title }}</a>                                                                                             
                 </h2>                                                                                                                                          
                 {{- with .Description -}}                                                                                                                      

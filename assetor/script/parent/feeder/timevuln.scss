@@ -16,31 +16,6 @@
         background-color: var(--white-900);
     }
 
-    > .head {
-        margin-bottom: var(--gr-lg);
-    }
-
-    .item {
-        margin-bottom: var(--gr-lg);
-    }
-
-    .card .head {
-        gap: var(--gr-xs);
-        margin-bottom: var(--gr-sm);
-    }
-
-    .body {
-        margin-bottom: var(--gr-sm);
-    }
-
-    .foot {
-        padding-top: var(--gr-xs);
-    }
-
-    .more {
-        margin-bottom: var(--gr-xl);
-    }
-
     .head h2{
         width: fit-content;
         border-bottom: 2px solid var(--red-600);

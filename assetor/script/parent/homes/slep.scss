@@ -1,13 +1,9 @@
 .raileds {
     color: var(--text-primary-900);
     background: var(--surface-900);
-    padding-block: var(--gr-xl);
 
     .wrap {
         padding-inline: var(--section-gaps);
-    }
-    .title h3 {
-        margin-bottom: var(--gr-3xs);
     }
     .rule-muted {
         border: 0;
@@ -33,7 +29,6 @@
         flex: 1 1 auto;
         inline-size: 1.5px;
         min-block-size: 3rem;
-        margin-block: var(--gr-xs);
         background: var(--border-line);
         overflow: hidden;
     }
@@ -47,12 +42,6 @@
 
     .body p {
         color: var(--text-primary-400);
-    }
-    .body {
-        padding-bottom: var(--gr-xl);
-    }
-    .body h4 {
-        margin-bottom: var(--gr-sm);
     }
     .body p + p {
         margin-top: var(--gr-sm);

@@ -7,13 +7,8 @@
 		--icon-size: 3rem;
 	}
 
-    .header {
-		margin-bottom: var(--gr-lg);
-    }
-
     .title {
 		color: var(--text-heading-900);
-		margin-bottom: var(--gr-xs);
     }
 
     .subtitle {
@@ -218,88 +213,6 @@
 		background: var(--surface-800);
 		color: var(--text-primary-400);
 		border: 1px dashed var(--border-card);
-    }
-
-    /* golden ratio spacing */
-    > .list > .item {
-		gap: var(--gr-sm);
-		margin-bottom: var(--gr-md);
-
-		@media (min-width: 768px) {
-			gap: var(--gr-md);
-		}
-    }
-
-    .card {
-		margin-bottom: var(--gr-xs);
-
-		@media (min-width: 768px) {
-			margin-bottom: var(--gr-lg);
-			margin-inline-start: var(--gr-md);
-		}
-    }
-
-    .meta,
-    .tags {
-		gap: var(--gr-xs);
-    }
-
-    .meta {
-		margin-bottom: var(--gr-sm);
-    }
-
-    .card-title {
-		padding-block: var(--gr-xs);
-		margin-bottom: var(--gr-xs);
-    }
-
-    .desc {
-		padding-bottom: var(--gr-sm);
-		margin-bottom: var(--gr-sm);
-    }
-
-    .specs {
-		gap: var(--gr-sm);
-		padding-block: var(--gr-sm);
-		margin-bottom: var(--gr-sm);
-    }
-
-    .spec .label {
-		margin-bottom: var(--gr-xs);
-    }
-
-    .users {
-		gap: var(--gr-md);
-		padding-block: var(--gr-sm) var(--gr-md);
-		margin-bottom: var(--gr-sm);
-
-		.role {
-			gap: var(--gr-2xs);
-		}
-
-		.label {
-			margin-bottom: var(--gr-xs);
-		}
-    }
-
-    .cals {
-		gap: var(--gr-xs);
-		margin-bottom: var(--gr-sm);
-    }
-
-    .footer {
-		gap: var(--gr-sm);
-		padding-top: var(--gr-sm);
-    }
-
-    .actions {
-		gap: var(--gr-xs);
-    }
-
-    .paged {
-		gap: var(--gr-xs);
-		margin-top: var(--gr-lg);
-		padding-top: var(--gr-md);
     }
 }
 

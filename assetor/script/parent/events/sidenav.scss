@@ -2,15 +2,6 @@
 
     .header{
         color: var(--red-900);
-        margin-bottom: var(--gr-md);
-    }
-
-    .title{
-        margin-bottom: var(--gr-xs);
-    }
-
-    ul{
-        margin-bottom: var(--gr-lg);
     }
 
     .desc, .header .subtitle{
@@ -18,7 +9,6 @@
     }
 
     li{
-        padding-block: var(--gr-md);
         border-top: 1px solid var(--border-line);
     }
 
@@ -28,15 +18,9 @@
 
     .head{
         color: var(--text-primary-900);
-        margin-bottom: var(--gr-xs);
-    }
-
-    .desc{
-        margin-bottom: var(--gr-sm);
     }
 
     .cta{
-        gap: var(--gr-2xs);
         color: var(--text-accents-600);
     }
 

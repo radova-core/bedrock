@@ -1,30 +1,30 @@
 
-<section class="tutorial xs:py-6 lg:py-8 lg:pr-8">
-   <div class="head xs:mb-6">
+<section class="tutorial py-lg lg:pr-8">
+   <div class="head mb-md">
     <span class="label ff-mono uppercase fw-400">toppic // issue</span>
    </div>
 
    {{- $num := 0 -}}
-    <ul class="tag-list xs:mb-8">
+    <ul class="tag-list mb-lg">
     {{- range site.Taxonomies.issue -}}
     {{- $num = add $num 1 -}}
 
        {{ if le $num 11 }}
         <li>
-            <div class="tag-item flex item-center justify-between xs:gap-3 xs:py-3" href="{{ .Page.RelPermalink }}">
-                <div class="flex items-center xs:gap-3">
+            <a class="tag-item flex items-center justify-between py-sm" href="{{ .Page.RelPermalink }}">
+                <div class="tag-main flex items-center gap-xs">
                     <span class="num ff-mono fw-700 xs:text-xl">{{ printf "%02d" $num }}</span>
                     <span class="name capitalize fw-400 xs:text-md">{{ .Page.LinkTitle }}</span>
                     <span class="count ff-mono xs:text-sm">({{ .Count }}) <i class="ph ph-arrow-right xs:ml-1"></i> </span>
                 </div>
-            </div>
+            </a>
         </li>
         {{ end }}
     {{- end -}}
     </ul>
 
-    <div class="foot xs:pt-6">
-        <h2 class="text-4xl pb-3"> Skip what you want to skip</h2>
+    <div class="foot pt-md">
+        <h2 class="text-4xl mb-xs"> Skip what you want to skip</h2>
         <h3>Just As Simple As That</h3>
     </div>
     

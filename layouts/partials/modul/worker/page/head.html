@@ -3,16 +3,16 @@
 {{- $enroll := .Params.enroll -}}
 {{- $isOpen := eq ($enroll.stat | default false) true -}}
 
-<header class="ev-header">
+<header class="ev-header pb-lg">
     <!-- bedge and cta back to event -->
-    <div class="ev-top flex flex-wrap items-center justify-between">
+    <div class="flex flex-wrap items-center justify-between gap-sm mb-md">
         <a class="back-link inline-flex items-center round-all fw-700 xs:gap-2 xs:py-2 xs:px-4 xs:text-xs" href="{{ "/events/" | relLangURL }}">
             <i class="ph ph-arrow-left" aria-hidden="true"></i>
             <span>All Events</span>
         </a>
 
         
-        <div class="ev-tags flex flex-wrap items-center">
+        <div class="flex flex-wrap items-center gap-xs">
             <span class="badge inline-flex items-center round-md ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss">{{ $kindLabel }}</span>
             {{- with $detail.level -}}
                 <span class="badge inline-flex items-center round-md ff-mono uppercase fw-700 xs:py-1 xs:px-3 xs:text-xss">{{ . }}</span>
@@ -26,17 +26,17 @@
     </div>
     
     <!-- title event -->
-    <h1 class="ev-title fw-900 xs:text-2xl md:text-4xl">{{ .Title }}</h1>
+    <h1 class="ev-title fw-900 xs:text-2xl md:text-4xl mb-sm">{{ .Title }}</h1>
 
     {{- with .Description -}}
-        <p class="ev-lead xs:text-md md:text-lg">{{ . }}</p>
+        <p class="ev-lead xs:text-md md:text-lg mb-md">{{ . }}</p>
     {{- end -}}
 
     <!-- detail event -->
-    <dl class="ev-facts grid xs:grid-cols-1 sm:grid-cols-2 lg:grid-cols-4" aria-label="Event key facts">
+    <dl class="grid xs:grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-sm" aria-label="Event key facts">
         {{- with $detail.start -}}
             <div class="fact-card round-md xs:p-4">
-                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Date &amp; Time</dt>
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Date &amp; Time</dt>
                 <dd class="fact-value fw-700 xs:text-sm">
                     {{- (time .).Format "02 Jan 2006 · 15:04" -}}
                     {{- with $detail.close -}}–{{- (time .).Format "15:04" -}}{{- end }} WIB
@@ -46,22 +46,22 @@
 
         {{- if or $detail.label $detail.venue -}}
             <div class="fact-card relative round-md xs:p-4">
-                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Location</dt>
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Location</dt>
                 <dd class="fact-value fw-700 xs:text-sm">
                     {{- $detail.venue.name | default $detail.label -}}
                 </dd>
 
                 {{- if or $detail.venue.addr $detail.entry -}}
-                    <details class="loc-popup relative">
+                    <details class="relative mt-xs">
                         <summary class="loc-btn inline-flex items-center round-all fw-700 xs:gap-1 xs:py-1 xs:px-3 xs:text-xss">
                             <i class="ph ph-map-pin" aria-hidden="true"></i>
                             <span>Location details</span>
                         </summary>
                         <div class="loc-popover absolute left-0 z-30 round-md shadow-lg xs:p-4" role="region" aria-label="Venue details">
-                            <p class="popover-kicker ff-mono uppercase fw-700 xs:text-xss">Venue &amp; Access</p>
+                            <p class="popover-kicker ff-mono uppercase fw-700 xs:text-xss mb-2xs">Venue &amp; Access</p>
                             {{- with $detail.venue -}}
-                                {{- with .name -}}<p class="popover-title fw-700 xs:text-sm">{{ . }}</p>{{- end -}}
-                                {{- with .addr -}}<p class="popover-addr xs:text-xs">{{ . }}</p>{{- end -}}
+                                {{- with .name -}}<p class="popover-title fw-700 xs:text-sm mb-2xs">{{ . }}</p>{{- end -}}
+                                {{- with .addr -}}<p class="popover-addr xs:text-xs mb-xs">{{ . }}</p>{{- end -}}
                                 {{- with .maps -}}
                                     <a class="popover-link inline-flex items-center fw-700 xs:gap-1 xs:text-xs" href="{{ . }}" target="_blank" rel="noopener">
                                         <span>Open Maps</span>
@@ -70,7 +70,7 @@
                                 {{- end -}}
                             {{- end -}}
                             {{- with $detail.entry -}}
-                                <div class="popover-entry flex flex-wrap">
+                                <div class="popover-entry flex flex-wrap gap-xs mt-xs pt-xs">
                                     {{- range . -}}
                                         <a class="popover-link inline-flex items-center ff-mono fw-700 xs:gap-1 xs:text-xss" href="{{ .link }}" target="_blank" rel="noopener">
                                             <span>{{ .name }}</span>
@@ -87,13 +87,13 @@
 
         {{- with $detail.seats -}}
             <div class="fact-card round-md xs:p-4">
-                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Capacity</dt>
+                <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Capacity</dt>
                 <dd class="fact-value fw-700 xs:text-sm">{{ . }} seats</dd>
             </div>
         {{- end -}}
 
         <div class="fact-card round-md xs:p-4">
-            <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss">Ticket Price</dt>
+            <dt class="fact-label ff-mono uppercase fw-700 xs:text-xss mb-2xs">Ticket Price</dt>
             <dd class="fact-value fw-700 xs:text-sm">
                 {{- with $enroll.price -}}Rp{{ lang.FormatNumber 0 . }}{{- else -}}Free{{- end -}}
             </dd>

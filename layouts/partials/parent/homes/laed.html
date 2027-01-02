@@ -1,11 +1,11 @@
 {{- with .Params.lead_2 -}}
 <section aria-labelledby="lead-title" class="lead-one flex align-center">
-    <div class="wrap w-full">
+    <div class="wrap w-full py-xl">
         <div class="head flex flex-wrap items-center justify-between w-full ff-mono xs:gap-2 xs:text-xs md:text-sm">
             {{- with .head -}}<span>// {{ . -}}</span>{{- end -}}
             {{- with .iter -}}<span class="iter">({{ . }})</span>{{- end -}}
         </div>
-        <div class="main flex xs:gap-4 md:gap-6">
+        <div class="main flex py-md xs:gap-4 md:gap-6">
             <h2 class="text-hero capitalize">
                 {{- with .lead_bold -}}<span class="bold capitalize">{{- . -}}</span>{{- end -}}
                 {{- with .lead_base -}}<span class="base capitalize xs:pl-2 md:pl-3">{{- . -}}</span>{{- end -}}

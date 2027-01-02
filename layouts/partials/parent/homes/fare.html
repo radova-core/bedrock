@@ -1,9 +1,9 @@
-<section class="diciple">
+<section class="diciple py-xl">
     <ul class="wrap grid xs:grid-cols-1 md:grid-cols-2">
         {{- range .Params.feat_1 -}}
         <li class="boxs top xs:p-6 sm:p-8 lg:p-12">
-            <h3 class="xs:text-lg md:text-xl">
-                {{- with .iter -}}<div class="iter fw-400 xs:text-sm md:text-md lg:text-xl">{{ . }} / </div>{{- end -}}
+            <h3 class="mb-sm xs:text-lg md:text-xl">
+                {{- with .iter -}}<div class="iter fw-400 mb-2xs xs:text-sm md:text-md lg:text-xl">{{ . }} / </div>{{- end -}}
                 {{- with .lead -}}<div class="lead xs:text-lg md:text-xl lg:text-2xl">{{ . }}</div>{{- end -}}
             </h3>
             {{- with .desc -}}<p class="desc xs:text-md md:text-lg">{{ . }}</p>{{- end -}}

@@ -7,15 +7,15 @@
     {{- end -}}
 {{- end -}}
 
-<header class="st-header xs:pb-6 xs:mb-6 md:mb-8">
-    <div class="flex flex-wrap items-center justify-between xs:gap-3 xs:mb-4">
+<header class="st-header pb-md mb-md">
+    <div class="flex flex-wrap items-center justify-between gap-sm mb-sm">
         <a class="back-link inline-flex items-center ff-mono uppercase fw-700 xs:gap-2 xs:text-xss" href="{{ "/feeder/" | relLangURL }}">
             <i class="ph ph-arrow-left" aria-hidden="true"></i>
             <span>Latest</span>
         </a>
 
         {{- if gt (len $terms) 0 -}}
-            <div class="flex flex-wrap items-center xs:gap-2">
+            <div class="flex flex-wrap items-center gap-xs">
                 {{- range $terms -}}
                     <span class="topic-tag ff-mono uppercase fw-700 xs:py-1 xs:px-2 xs:text-xss">{{ strings.TrimSpace . }}</span>
                 {{- end -}}
@@ -23,14 +23,14 @@
         {{- end -}}
     </div>
 
-    <h1 class="st-title fw-900 xs:text-2xl xs:mb-4 md:text-4xl">{{ .Title }}</h1>
+    <h1 class="st-title fw-900 xs:text-2xl md:text-4xl mb-sm">{{ .Title }}</h1>
 
     {{- with .Description -}}
-        <p class="st-lead xs:pl-4 xs:mb-6 xs:text-md md:text-lg">{{ . }}</p>
+        <p class="st-lead xs:pl-4 xs:text-md md:text-lg mb-md">{{ . }}</p>
     {{- end -}}
 
-    <div class="byline flex flex-wrap items-center justify-between xs:gap-3 xs:pt-4">
-        <div class="flex flex-wrap items-center xs:gap-2 xs:text-xs md:text-sm">
+    <div class="byline flex flex-wrap items-center justify-between gap-sm pt-sm">
+        <div class="flex flex-wrap items-center xs:text-xs md:text-sm gap-xs">
             {{- with .Params.owner -}}
                 <span class="author fw-700">By {{ . }}</span>
                 <span class="sep" aria-hidden="true">·</span>

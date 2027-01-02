@@ -41,14 +41,9 @@
     .right {
         display: flex;
         flex-direction: column;
-        gap: var(--gr-md);
 
         .strip {
             align-items: center;
-        }
-        .hero-actions {
-            gap: var(--gr-sm);
-            margin-top: var(--gr-xs);
         }
     }
 

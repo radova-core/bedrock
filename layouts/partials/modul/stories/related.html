@@ -2,8 +2,8 @@
 {{- $related := (where (where site.RegularPages "Section" "stories") "Permalink" "ne" $current).ByDate.Reverse | first 4 -}}
 
 {{- if gt (len $related) 0 -}}
-<section class="stories-related xs:mt-12 xs:pt-8" aria-labelledby="stories-related-heading">
-    <div class="head flex items-center justify-between xs:mb-6">
+<section class="stories-related mt-xl pt-lg" aria-labelledby="stories-related-heading">
+    <div class="head flex items-center justify-between mb-md">
         <h2 id="stories-related-heading" class="ff-head fw-700 xs:text-lg md:text-xl">
             More from Radova Stories
         </h2>
@@ -12,7 +12,7 @@
         </a>
     </div>
 
-    <div class="grid xs:grid-cols-1 md:grid-cols-2 xs:gap-6">
+    <div class="grid xs:grid-cols-1 md:grid-cols-2 gap-md">
         {{- range $related -}}
             {{- $item := . -}}
             {{- $cover := "/fallback/course.jpg" | relURL -}}
@@ -22,26 +22,26 @@
                 {{- end -}}
             {{- end -}}
 
-            <article class="medium-card flex flex-col justify-between xs:pb-6">
+            <article class="medium-card flex flex-col justify-between pb-md">
                 <div>
-                    <a class="thumb block xs:mb-4 round-md" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+                    <a class="thumb block mb-sm round-md" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
                         <img class="block w-full round-md" src="{{ $cover }}" alt="{{ .Title }}" loading="lazy" decoding="async">
                     </a>
 
                     {{- with .Params.owner -}}
-                        <p class="byline ff-body fw-600 xs:text-xs xs:mb-2">{{ . }}</p>
+                        <p class="byline ff-body fw-600 xs:text-xs mb-xs">{{ . }}</p>
                     {{- end -}}
 
-                    <h3 class="title ff-head fw-900 xs:text-lg xs:mb-2">
+                    <h3 class="title ff-head fw-900 xs:text-lg mb-xs">
                         <a href="{{ .RelPermalink }}">{{ .Title }}</a>
                     </h3>
 
                     {{- with .Description -}}
-                        <p class="desc xs:text-sm xs:mb-4">{{ . | plainify | truncate 105 }}</p>
+                        <p class="desc xs:text-sm mb-sm">{{ . | plainify | truncate 105 }}</p>
                     {{- end -}}
                 </div>
 
-                <div class="meta flex items-center xs:gap-2 ff-mono xs:text-xss">
+                <div class="meta flex items-center gap-xs ff-mono xs:text-xss">
                     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
                     <span aria-hidden="true">·</span>
                     <span>{{ .ReadingTime }} min read</span>

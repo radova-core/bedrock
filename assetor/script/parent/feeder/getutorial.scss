@@ -6,10 +6,10 @@
 }
 
 .tutorial {
+
     .label {
-            color: var(--red-600);
-            letter-spacing: 0.06em;
-        }
+        color: var(--red-600);
+        letter-spacing: 0.06em;
     }
 
     .tag-list li {
@@ -17,32 +17,29 @@
     }
 
     .tag-item {
+        color: var(--text-primary-900);
+        transition: color 0.16s ease;
 
         .num {
             color: var(--red-600);
             transition: color 0.16s ease;
         }
 
-        color: var(--text-primary-900);
-        transition: color 0.16s ease;
-
-        .count{
+        .count {
             color: var(--text-primary-400);
 
             i {
-                transition: transition 0.16s ease;
-            }
-
-            &:hover {
-                color: var(--red-600);
-
-                .count{
-                    color: var(--text-primary-400);
-                }
-
-                i {
-                    transform: translateX(2rem);
-                }
+                display: inline-block;
+                transition: transform 0.16s ease;
             }
         }
+
+        &:hover {
+            color: var(--red-600);
+
+            .count i {
+                transform: translateX(2rem);
+            }
+        }
+    }
 }

@@ -19,7 +19,7 @@
 				</div>
 			{{- end -}}
 		</div>
-		<div class="right xs:pl-0 md:pl-8 lg:pl-8">
+		<div class="right gap-md xs:pl-0 md:pl-8 lg:pl-8">
 			 <div class="strip flex flex-wrap justify-between xs:gap-2">
 				{{- with .Params.heros.peel -}}
 					<p class="chip inline-flex items-center round-all fw-700 m-0 xs:gap-1 xs:py-1 xs:px-3 xs:text-xss sm:text-xs">{{- . -}}</p>
@@ -35,7 +35,7 @@
 			{{- with .Params.heros.desc -}}<p class="desc m-0 xs:text-md md:text-lg">{{ . }}</p>{{- end -}}
 
 			{{ if eq .IsHome true }}
-			<div class="hero-actions flex items-center flex-wrap m-0">
+			<div class="hero-actions flex items-center flex-wrap m-0 gap-sm mt-xs">
 				{{- with .Params.heros.action_1 -}}
 				<a href="{{- with .link -}}{{- . -}}{{- end -}}" class="btn btn-lg btn-primary inline-flex items-center justify-center xs:w-full sm:w-auto">
 					{{- with .name -}}<span>{{ . }}</span>{{- end -}}

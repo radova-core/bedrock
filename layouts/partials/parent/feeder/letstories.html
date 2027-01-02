@@ -1,11 +1,11 @@
 <section class="main-story">
 
-    <div class="head justify-between px-12 pt-8 pb-4 lg:grid grid-cols-12">
+    <div class="head justify-between px-12 pt-lg pb-md max-lg:flex max-lg:flex-col max-lg:gap-sm lg:grid grid-cols-12">
         <div class="md:col-span-8">
             <p class="text-xl ">Getting Pay close attention to how they pull it off under the hood, stop sleeping on the docs, and flex your own skills by putting it into practice on Radova Linux</p>
         </div>
-        <div class="pb-2 md:col-span-4 lg:ml-8">
-            <h2 class="text-3xl pb-3">LET HEAR, THEIR STORIES</h2>
+        <div class="side md:col-span-4 lg:ml-8">
+            <h2 class="text-3xl mb-xs">LET HEAR, THEIR STORIES</h2>
             <a class="action text-xl cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
                 Explore Stories <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
             </a>
@@ -13,20 +13,20 @@
     </div>
     <ul class="main">
         {{- range first 20 (where site.RegularPages "Section" "stories").ByDate -}}
-        <li class="lg:px-12 py-6"><a href="{{ .RelPermalink }}">
-            <article class="grid grid-cols-12 xs:gap-0 lg:gap-12">
-                <div class="head grid items-between xs:col-span-12 lg:col-span-5">
+        <li class="lg:px-12 py-md"><a href="{{ .RelPermalink }}">
+            <article class="grid grid-cols-12 gap-sm lg:gap-lg">
+                <div class="head grid items-between gap-xs xs:col-span-12 lg:col-span-5">
                     <h3 class="lead text-xl fw-600 capitalize">{{ .Title }}</h3>
                     <p class="text-sm">
                         {{- .ReadingTime -}} <span class="spare"> Minute{{ if ne .ReadingTime 1 }}s{{ end }} Read</span>
                     </p>
                 </div>
                 <div class="desc xs:col-span-12 lg:col-span-7">
-                    <p class="mb-6">{{ .Description }}</p>
+                    <p class="mb-sm">{{ .Description }}</p>
                     <div class="meta flex justify-between">
-                        <div class="owner text-sm capitalize flex items-center">
+                        <div class="owner text-sm capitalize flex items-center gap-xs">
                             <p>{{- .Params.owner -}}</p>
-                            <div class="dot round-all mx-2"></div>
+                            <div class="dot round-all"></div>
                             <p class="capitalize">{{- strings.FirstUpper .Params.terms -}}</p>
                         </div>
                         <div class="date text-sm capitalize">

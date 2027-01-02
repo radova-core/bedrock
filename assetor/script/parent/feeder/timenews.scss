@@ -43,31 +43,4 @@
             -webkit-box-orient: vertical;
 
         }
-
-        .lead {
-            margin-bottom: var(--gr-xl);
-        }
-
-        .lead h1,
-        .lead .desc {
-            margin-bottom: var(--gr-sm);
-        }
-
-        .lead .meta {
-            gap: var(--gr-2xs);
-            margin-bottom: var(--gr-lg);
-        }
-
-        .substrip {
-            gap: var(--gr-md);
-        }
-
-        .substrip li {
-            padding-top: var(--gr-sm);
-        }
-
-        .substrip .tag,
-        .substrip h2 {
-            margin-bottom: var(--gr-xs);
-        }
     }           
