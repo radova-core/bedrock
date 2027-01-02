@@ -31,6 +31,16 @@ $spacings: (
 	"6": 1.5rem,
 	"8": 2rem,
 	"12": 3rem,
+
+	// Custom Spacing for golden ratio, by ikhsanadzani
+	"3xs": var(--gr-3xs),
+	"2xs": var(--gr-2xs),
+	"xs": var(--gr-xs),
+	"sm": var(--gr-sm),
+	"md": var(--gr-md),
+	"lg": var(--gr-lg),
+	"xl": var(--gr-xl),
+	"2xl": var(--gr-2xl),
 );
 
 $font-sizes: (
